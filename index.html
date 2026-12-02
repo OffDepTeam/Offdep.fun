@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base href="/">
+    <link rel="shortcut icon" href="old-office-logo-Photoroom.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OffDep</title>
+    <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+
+    <header class="app-header">
+        <a class="brand" href="/" data-view="home" aria-label="OffDep home">
+            <img src="office-logo.png" alt="OffDep">
+        </a>
+        <nav class="main-nav" aria-label="Main navigation" data-i18n-aria-label="mainNavigation">
+            <a href="/info" data-view="info" data-i18n="navInfo">Info</a>
+            <a href="/news" data-view="news" data-i18n="navNews">News</a>
+            <a href="https://github.com/OffDepTeam/Offdep.fun">Github</a>
+            <a href="/download" data-view="download" data-i18n="navDownload">Download</a>
+            <a href="/contact" data-view="contact" data-i18n="navContact">Contact</a>
+            <a href="/privacy" data-view="privacy" data-i18n="navPrivacy">Privacy Policy</a>
+            <a href="/credits" data-view="credits" data-i18n="navCredits">Credits</a>
+            <a href="https://discord.gg/57JkBpxnU2">Discord</a>
+            <a href="https://www.donationalerts.com/r/mr_dep1" data-i18n="navDonate">Donate❤️</a>
+            <button class="ukraine-button" id="ukraine-button" type="button" hidden>не натискати</button>
+            <select class="language-select" id="language-select" aria-label="Select language" data-i18n-aria-label="languageSelectorLabel">
+                <option value="en">English</option>
+                <option value="ru">Русский</option>
+                <option value="de">Deutsch</option>
+                <option value="uk">Українська</option>
+                <option value="kk">Қазақша</option>
+                <option value="bg">Български</option>
+            </select>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <section class="hero-card" id="home" data-view-panel>
+            <div class="aero-titlebar">
+                <span class="aero-titlebar-icon" aria-hidden="true"></span>
+                <span class="aero-titlebar-title">OffDep</span>
+                <span class="aero-window-controls" aria-hidden="true">
+                    <span class="aero-window-control aero-minimize">_</span>
+                    <span class="aero-window-control aero-maximize">□</span>
+                    <span class="aero-window-control aero-close">×</span>
+                </span>
+            </div>
+            <div class="xp-window-content">
+                <p class="hero-tagline" data-i18n="heroTagline">Want free Office? Old? Classic? Meet Offdep.</p>
+                <img class="hero-image" src="office-loading-screen.png" alt="Office screen showing “We're getting things ready”" data-i18n-alt="heroImageAlt">
+                <h1 data-i18n="homeTitle">Welcome to OffDep</h1>
+                <p data-i18n="homeDescription">Choose a tab above to explore the site.</p>
+                <a class="button-primary" href="/download" data-view="download" data-i18n="downloadForWindows">Download for Windows</a>
+            </div>
+        </section>
+
+        <section class="content-card" id="info" data-view-panel hidden>
+            <h2 data-i18n="infoTitle">Information</h2>
+            <p data-i18n="infoDescription">OffDep provides information about Office software and its versions.</p>
+        </section>
+
+        <section class="content-card" id="download" data-view-panel hidden>
+            <h2 data-i18n="office2024Title">Office 2024</h2>
+            <p data-i18n="office2024Description">Office 2024 is the latest version of Microsoft Office, offering the most recent features and improvements.</p>
+            <a class="button-download" href="https://drive.usercontent.google.com/download?id=18W5vqkr3kDASr9k2ZkZKg87IUqLdepev&export=download&authuser=0&confirm=t&uuid=cf857b6b-3bc2-4afb-aa30-154d88886a4f&at=AMrWOn132g7QehPplDzrmFL5831G:1794599187556" data-i18n="office2024Download">Download Office 2024</a>
+
+            <button class="button-primary older-versions-toggle" id="older-versions-toggle" type="button" aria-expanded="false" aria-controls="older-versions">Older versions</button>
+            <div id="older-versions" hidden>
+                <h2 data-i18n="office2013Title">Office 2013</h2>
+                <p data-i18n="office2013Description">Office 2013 is a version of Microsoft Office released in 2013. It includes applications such as Word 2013, Excel 2013, PowerPoint 2013, Outlook 2013 and Lync 2013.</p>
+                <a class="button-download" href="https://www.mediafire.com/file/xaz4ibo0b65hjf9/Office_Pro_Plus_2013.7z/file" target="_blank" rel="noopener noreferrer" data-i18n="office2013Download">Download Office 2013</a>
+            
+                <h2 data-i18n="office2016Title">Office 2016</h2>
+                <p data-i18n="office2016Description">Office 2016 is a version of Microsoft Office released in 2015. It includes applications such as Word 2016, Excel 2016, PowerPoint 2016, Outlook 2016 and Skype For Business 2016.</p>
+                <a class="button-download" href="https://drive.usercontent.google.com/download?id=1Xcgf4ViY-gJTQezwHLPLS47omANmnJnQ&export=download&authuser=0&confirm=t&uuid=9c4a20a3-22f7-4068-96ff-00059092e4e7&at=AMrWOn3sT4CUNBcxOckkUaXI37db%3A1794598915782" data-i18n="office2016Download">Download Office 2016</a>
+            
+                <h2 data-i18n="office2019Title">Office 2019</h2>
+                <p data-i18n="office2019Description">Office 2019 is a version of Microsoft Office released in 2018
+    . It includes applications such as Word 2019, Excel 2019, PowerPoint 2019, Outlook 2019 and Skype For Business 2019.</p>
+                <a class="button-download" href="https://drive.usercontent.google.com/download?id=1W6oYLsdwHH5voSua4r39z-X_grDKBo0G&export=download&authuser=0&confirm=t&uuid=af5d5a56-f7a4-4f97-b506-b154c7fe596b&at=AMrWOn1JNKHPthvyJfA39w_dohPP%3A1794598740890" data-i18n="office2019Download">Download Office 2019</a>
+
+                <h2 data-i18n="office2021Title">Office 2021</h2>
+                <p data-i18n="office2021Description">Office 2021 is a version of Microsoft Office released in 2020. It includes applications such as Word 2021, Excel 2021, PowerPoint 2021, and Outlook 2021. It's before last version of Office who has - Updates, New features and Improved Performance.</p>
+                <a class="button-download" href="https://drive.usercontent.google.com/download?id=1XKEnCQ8JgVd803m6MAAfgKeQcAqAXhI2&export=download&authuser=0" data-i18n="office2021Download">Download Office 2021</a>
+
+                <h2 data-i18n="office2007Title">Office 2007</h2>
+                <p data-i18n="office2007Description">Office 2007 is an older version of Microsoft Office.</p>
+                <a class="button-download" href="https://drive.usercontent.google.com/download?id=1H5IapsC4xJr5MDFfmSwISMJAobjonSsX&export=download&authuser=0&confirm=t&uuid=5cf65297-776f-426b-bbc7-08c54a48a393&at=AMrWOn0qOg2Wk2szBhGZ-GiPfsP-:1794678681268" target="_blank" rel="noopener noreferrer" data-i18n="office2007Download">Download Office 2007</a>
+            </div>
+        </section>
+        <section class="content-card" id="not-found" data-view-panel hidden>
+            <h2>404 - Page not found</h2>
+            <p>The page you are looking for doesn't exist or may have moved.</p>
+            <a class="button-primary" href="/" data-view="home">Return to OffDep</a>
+        </section>
+        <section class="content-card" id="github" data-view-panel hidden>
+            <h2 data-i18n="githubTitle">GitHub</h2>
+            <p data-i18n="githubDescription">Visit GitHub to find or publish the OffDep project repository.</p>
+            <a class="button-primary" href="https://github.com/misterder001-afk" target="_blank" rel="noopener noreferrer" data-i18n="githubOpen">Open GitHub</a>
+        </section>
+
+        <section class="content-card" id="contact" data-view-panel hidden>
+            <h2 data-i18n="contactTitle">Contact</h2>
+            <p data-i18n="contactDescription">Email: offdep.support@gmail.com</p>
+            
+        </section>
+        <section class="content-card" id="privacy" data-view-panel hidden>
+            <h2 data-i18n="privacyTitle">Privacy Policy</h2>
+            <p data-i18n="privacyP1">OffDep is an informational website. We do not require account creation, and we do not sell or rent personal information.</p>
+            <p data-i18n="privacyP2">When you visit the site, we do not intentionally collect personal data such as names or email addresses unless you contact us directly using the email shown on the Contact page.</p>
+            <p data-i18n="privacyP3">Some third-party services used to distribute downloads or host files (such as Google Drive or other external links) may have their own privacy practices. We recommend reviewing their policies before submitting personal information.</p>
+            <p data-i18n="privacyP4">We may use standard server logs or hosting analytics to maintain the website, prevent abuse, and improve reliability. These logs are used only for operational purposes and are not used to build personal profiles.</p>
+            <p data-i18n="privacyP5">If you contact OffDep using the address above, we will use that information only to respond to your message and support request.</p>
+            <p data-i18n="privacyP6">We may update this policy from time to time. The latest version will always be available on this page.</p>
+            <p data-i18n="privacyP7">By downloading any Office product, you agree to this Privacy Policy.</p>
+            <p data-i18n="officeLicensingNote">OffDep does not sell Office products; this project is for nostalgia and information about older software. Microsoft Office is licensed software and requires a valid license and activation under Microsoft's terms. Contact me privately for help installing or activating a legitimately licensed copy.</p>
+            <p data-i18n="privacyDiscordNote">I don't advertise my Discord server. If you join, it would mean a lot to me.</p>
+            <h1 data-i18n="privacyWarning" style="margin: 22px auto 18px; text-align: center; color: var(--offdep-ink);">This site is NOT created by Microsoft Corporation®!</h1>
+        </section>
+        <section class="content-card" id="credits" data-view-panel hidden>
+            <h2 data-i18n="creditsTitle">Credits</h2>
+            <p data-i18n="creditsDescription">OffDep is a fan-made project inspired by classic Office branding and support content for Office installers and version info.</p>
+            <ul class="credits-list">
+                <li>OffDep project and design: MrDep001</li>
+                <li>Brand inspiration: Microsoft Office visual identity</li>
+                <li>Community support: GitHub and Discord contributors</li>
+            </ul>
+        </section>
+        <section class="content-card" id="news" data-view-panel hidden>
+            <h2 data-i18n="newsTitle">News</h2>
+            <article>
+                <h3>V1.0.0</h3>
+                <p data-i18n="newsV100Date">On November 9, 2026, OffDep site version 1.0.0 officially opened to the public.</p>
+                <p data-i18n="newsDesignMinimalist">Design - Minimalist</p>
+            </article>
+            <article>
+                <h3>V1.0.1</h3>
+                <p data-i18n="newsV101Date">On November 15, 2026, OffDep site version 1.0.1 was released.</p>
+                <p data-i18n="newsDesignAero">Design - Aero 2007</p>
+                <p data-i18n="newsV101Tabs">Tabs - Added Privacy Policy and Credits.</p>
+            </article>
+            <article>
+                <h3>V1.1.0</h3>
+                <p data-i18n="newsV110Date">On November 17, 2026, OffDep site version 1.1.0 was released.</p>
+                <p data-i18n="newsDesignAero">Design - Aero 2007</p>
+                <p data-i18n="newsV110EasterEggs">Easter Eggs - Added a BSOD that appears after clicking the OffDep title five times. Clippy also appears after spending 15 seconds on any tab.</p>
+            </article>
+            <article>
+                <h3>V2.0</h3>
+                <p data-i18n="newsV200Date">On November 20, 2026, OffDep site version 2.0 was released.</p>
+                <p data-i18n="newsDesignAero">Design - Aero 2007</p>
+                <p data-i18n="newsV200EasterEggs">Easter Eggs - Added an Easter egg: switch to Ukrainian and click the "не натискати" button to play the song "Ой хто п'є, тому наливайте".</p>
+            </article>
+            <article>
+                <h3>V2.1</h3>
+                <p data-i18n="newsV210Date">On November 21, 2026, OffDep site version 2.1 was released.</p>
+                <p><span data-i18n="newsV210TabsPrefix">Tabs - Added the News tab.</span></p>
+            </article>
+        </section>
+        <section class="content-card" id="discord" data-view-panel hidden>
+            <h2 data-i18n="discordTitle">Discord</h2>
+            <p data-i18n="discordDescription">Join the OffDep community on Discord.</p>
+            <a class="button-primary" href="https://discord.gg/5n2zBzJfP" target="_blank" rel="noopener noreferrer" data-i18n="discordJoin">Join Discord</a>
+        </section>
+        <section class="content-card" id="donate" data-view-panel hidden>
+            <h2 data-i18n="donateTitle">Donate</h2>
+            <p data-i18n="donateDescription">If you like OffDep and want to support its development, consider making a donation</p>
+            <a class="button-primary" href="https://www.donationalerts.com/r/mr_dep1" target="_blank" rel="noopener noreferrer" data-i18n="donateButton">Donate</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span data-i18n="footer">© OffDep 2026. Not created by Microsoft Corporation®.</span>
+        <a href="/privacy" data-view="privacy" data-i18n="privacyLink">Privacy Policy</a>
+    </footer>
+
+    <div class="loading-screen" aria-hidden="true">
+        <div class="loading-content">
+            <p class="loading-brand">OffDep</p>
+            <div class="loading-dots" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+        </div>
+        <p class="loading-status">Loading OffDep...</p>
+    </div>
+
+    <script>
+        const viewLinks = document.querySelectorAll("[data-view]");
+        const viewPanels = document.querySelectorAll("[data-view-panel]");
+        const languageSelector = document.getElementById("language-select");
+        const loadingScreen = document.querySelector(".loading-screen");
+        const loadingBrand = document.querySelector(".loading-brand");
+        const loadingStatus = document.querySelector(".loading-status");
+        const brand = document.querySelector(".brand");
+        const homePanel = document.getElementById("home");
+        const homeButton = homePanel.querySelector(".button-primary");
+        const olderVersionsToggle = document.getElementById("older-versions-toggle");
+        const olderVersions = document.getElementById("older-versions");
+        const ukraineButton = document.getElementById("ukraine-button");
+        const loadingViews = new Set(["home", "info", "download", "news", "contact", "privacy", "credits"]);
+        let brandClickCount = 0;
+        let clippyShouldBeVisible = false;
+
+        brand.addEventListener("click", (event) => {
+            brandClickCount += 1;
+            if (brandClickCount === 5) {
+                brandClickCount = 0;
+                event.preventDefault();
+                event.stopPropagation();
+                triggerBSOD();
+            }
+        });
+
+        homePanel.addEventListener("pointermove", (event) => {
+            const bounds = homePanel.getBoundingClientRect();
+            homePanel.style.setProperty("--spotlight-x", `${event.clientX - bounds.left}px`);
+            homePanel.style.setProperty("--spotlight-y", `${event.clientY - bounds.top}px`);
+
+            const buttonBounds = homeButton.getBoundingClientRect();
+            const distanceX = Math.max(buttonBounds.left - event.clientX, 0, event.clientX - buttonBounds.right);
+            const distanceY = Math.max(buttonBounds.top - event.clientY, 0, event.clientY - buttonBounds.bottom);
+            const illumination = Math.max(0, 1 - Math.hypot(distanceX, distanceY) / 220);
+            homeButton.style.setProperty("--button-illumination", illumination.toFixed(2));
+            homeButton.style.setProperty("--button-brightness", (1 + illumination * 0.18).toFixed(2));
+        });
+        homePanel.addEventListener("pointerleave", () => {
+            homePanel.style.removeProperty("--spotlight-x");
+            homePanel.style.removeProperty("--spotlight-y");
+            homeButton.style.removeProperty("--button-illumination");
+            homeButton.style.removeProperty("--button-brightness");
+        });
+
+        const translations = {
+            en: {
+                pageTitle: "OffDep",
+                mainNavigation: "Main navigation",
+                languageSelectorLabel: "Select language",
+                loadingBrand: "OffDep",
+                loadingStatus: "Loading OffDep...",
+                redirecting: "Redirecting",
+                navInfo: "Info",
+                navNews: "News",
+                navDownload: "Download",
+                navContact: "Contact",
+                navPrivacy: "Privacy Policy",
+                navCredits: "Credits",
+                navDonate: "Donate❤️",
+                newsTitle: "News",
+                newsV100Date: "On November 9, 2026, OffDep site version 1.0.0 officially opened to the public.",
+                newsDesignMinimalist: "Design - Minimalist",
+                newsV101Date: "On November 15, 2026, OffDep site version 1.0.1 was released.",
+                newsDesignAero: "Design - Aero 2007",
+                newsV101Tabs: "Tabs - Added Privacy Policy and Credits.",
+                newsV110Date: "On November 17, 2026, OffDep site version 1.1.0 was released.",
+                newsV110EasterEggs: "Easter Eggs - Added a BSOD that appears after clicking the OffDep title five times. Clippy also appears after spending 15 seconds on any tab.",
+                newsV200Date: "On November 20, 2026, OffDep site version 2.0 was released.",
+                newsV200EasterEggs: "Easter Eggs - Added an Easter egg: switch to Ukrainian and click the \"не натискати\" button to play the song \"Ой хто п'є, тому наливайте\".",
+                newsV210Date: "On November 21, 2026, OffDep site version 2.1 was released.",
+                newsV210TabsPrefix: "Tabs - Added the News tab", 
+                heroImageAlt: "Office screen showing “We're getting things ready”",
+                heroTagline: "Want free Office? Old? Classic? Meet OffDep.",
+                homeTitle: "Welcome to OffDep",
+                homeDescription: "Choose a tab above to explore the site.",
+                downloadForWindows: "Download for Windows",
+                infoTitle: "Information",
+                infoDescription: "OffDep provides information about Office software and its versions.",
+                office2013Title: "Office 2013",
+                office2013Description: "Office 2013 is a version of Microsoft Office released in 2013. It includes applications such as Word 2013, Excel 2013, PowerPoint 2013, Outlook 2013 and Lync 2013. (who's dosen't work.)",
+                office2013Download: "Download Office 2013",
+                office2016Title: "Office 2016",
+                office2016Description: "Office 2016 is a version of Microsoft Office released in 2015. It includes applications such as Word 2016, Excel 2016, PowerPoint 2016, Outlook 2016 and Skype For Business 2016. (closed in 2025 year)",
+                office2016Download: "Download Office 2016",
+                office2019Title: "Office 2019",
+                office2019Description: "Office 2019 is a version of Microsoft Office released in 2018. It includes applications such as Word 2019, Excel 2019, PowerPoint 2019, Outlook 2019 and Skype For Business 2019. (closed in 2025 year)",
+                office2019Download: "Download Office 2019",
+                office2021Title: "Office 2021",
+                office2021Description: "Office 2021 is a before last version of Microsoft Office released in 2020. It includes applications such as Word 2021, Excel 2021, PowerPoint 2021, Outlook 2021 and Skype For Business 2021. (closed in 2025 year)",
+                office2021Download: "Download Office 2021",
+                office2007Title: "Office 2007",
+                office2007Description: "Office 2007 is an older version of Microsoft Office.",
+                office2007Download: "Download Office 2007",
+                office2024Title: "Office 2024",
+                office2024Description: "Office 2024 is the latest version of Microsoft Office, offering the most recent features and improvements.",
+                office2024Download: "Download Office 2024",
+                olderVersionsShow: "Older versions",
+                olderVersionsHide: "Hide older versions",
+                githubTitle: "GitHub",
+                githubDescription: "Visit GitHub to find or publish the OffDep project repository.",
+                githubOpen: "Open GitHub",
+                contactTitle: "Contact",
+                contactDescription: "Email: offdep.support@gmail.com",
+                privacyTitle: "Privacy Policy",
+                privacyLink: "Privacy Policy",
+                privacyP1: "OffDep is an informational website. We do not require account creation, and we do not sell or rent personal information.",
+                privacyP2: "When you visit the site, we do not intentionally collect personal data such as names or email addresses unless you contact us directly using the email shown on the Contact page.",
+                privacyP3: "Some third-party services used to distribute downloads or host files (such as Google Drive or other external links) may have their own privacy practices. We recommend reviewing their policies before submitting personal information.",
+                privacyP4: "We may use standard server logs or hosting analytics to maintain the website, prevent abuse, and improve reliability. These logs are used only for operational purposes and are not used to build personal profiles.",
+                privacyP5: "If you contact OffDep using the address above, we will use that information only to respond to your message and support request.",
+                privacyP6: "We may update this policy from time to time. The latest version will always be available on this page.",
+                privacyP7: "By downloading any Office product, you agree to this Privacy Policy.",
+                officeLicensingNote: "OffDep does not sell Office products; this project is for nostalgia and information about older software. Microsoft Office is licensed software and requires a valid license and activation under Microsoft's terms. Contact me privately for help installing or activating a legitimately licensed copy.",
+                privacyDiscordNote: "I don't advertise my Discord server. If you join, it would mean a lot to me.",
+                   privacyWarning: "This site is NOT created by Microsoft Corporation®!",
+                creditsTitle: "Credits",
+                creditsDescription: "OffDep is a fan-made project inspired by classic Office branding and support content for Office installers and version info.",
+                discordTitle: "Discord",
+                discordDescription: "Join the OffDep community on Discord.",
+                discordJoin: "Join Discord",
+                donateTitle: "Donate",
+                donateDescription: "If you like OffDep and want to support its development, consider making a donation.",
+                donateButton: "Donate",
+                clippyTitle: "It looks like you're looking for classic Office!",
+                clippyDescription: "Would you like help with installation or just want to hang out with other retro fans?",
+                clippyJoin: "Join our Discord",
+                clippyClose: "Close",
+                footer: "© OffDep 2026. Not created by Microsoft Corporation®."
+            },
+            ru: {
+                pageTitle: "OffDep",
+                mainNavigation: "Главная навигация",
+                languageSelectorLabel: "Выбрать язык",
+                loadingBrand: "OffDep",
+                loadingStatus: "Загрузка OffDep...",
+                redirecting: "Перенаправление",
+                navInfo: "Информация",
+                navNews: "Новости",
+                navDownload: "Скачать",
+                navContact: "Контакты",
+                navPrivacy: "Политика конфиденциальности",
+                navCredits: "Создатели",
+                navDonate: "Поддержать❤️",
+                newsTitle: "Новости",
+                newsV100Date: "9 ноября 2026 года версия сайта OffDep 1.0.0 официально стала доступна всем.",
+                newsDesignMinimalist: "Дизайн — минималистичный",
+                newsV101Date: "15 ноября 2026 года вышла версия сайта OffDep 1.0.1.",
+                newsDesignAero: "Дизайн — Aero 2007",
+                newsV101Tabs: "Вкладки — добавлены «Политика конфиденциальности» и «Создатели».",
+                newsV110Date: "17 ноября 2026 года вышла версия сайта OffDep 1.1.0.",
+                newsV110EasterEggs: "Пасхалки — добавлен синий экран BSOD, который появляется после пяти нажатий на название OffDep. Clippy также появляется, если провести на любой вкладке 15 секунд.",
+                newsV200Date: "20 ноября 2026 года вышла версия сайта OffDep 2.0.",
+                newsV200EasterEggs: "Пасхалки — добавлена пасхалка: переключите язык на украинский и нажмите кнопку «не натискати», чтобы услышать песню «Ой хто п'є, тому наливайте».",
+                newsV210Date: "21 ноября 2026 года вышла версия сайта OffDep 2.1.",
+                newsV210TabsPrefix: "Вкладки — Добавлена вкладка News.",
+                heroImageAlt: "Экран Office с надписью «Подготовка к работе»",
+                heroTagline: "Нужен бесплатный Office? Старинный? Классический? Встречайте OffDep.",
+                homeTitle: "Добро пожаловать в OffDep",
+                homeDescription: "Выберите вкладку выше, чтобы познакомиться с сайтом.",
+                downloadForWindows: "Скачать для Windows",
+                infoTitle: "Информация",
+                infoDescription: "OffDep рассказывает о программах Office и их версиях.",
+                office2013Title: "Office 2013",
+                office2013Description: "Office 2013 — версия Microsoft Office, выпущенная в 2013 году. В неё входят Word 2013, Excel 2013, PowerPoint 2013, Outlook 2013 и Lync 2013 (который больше не работает)",
+                office2013Download: "Скачать Office 2013",
+                office2016Title: "Office 2016",
+                office2016Description: "Office 2016 — версия Microsoft Office, выпущенная в 2015 году. В неё входят Word 2016, Excel 2016, PowerPoint 2016, Outlook 2016 и Skype для бизнеса 2016 (закрылся в 2025 году)",
+                office2016Download: "Скачать Office 2016",
+                office2019Title: "Office 2019",
+                office2019Description: "Office 2019 — версия Microsoft Office, выпущенная в 2018 году. В неё входят Word 2019, Excel 2019, PowerPoint 2019, Outlook 2019 и Skype для бизнеса 2019 (закрылся в 2025 году)",
+                office2019Download: "Скачать Office 2019",
+                office2021Title: "Office 2021",
+                office2021Description: "Office 2021 — предпоследняя версия Microsoft Office, выпущенная в 2020 году. В неё входят Word 2021, Excel 2021, PowerPoint 2021, Outlook 2021 и Skype для бизнеса 2021 (закрылся в 2025 году)",
+                office2021Download: "Скачать Office 2021",
+                office2007Title: "Office 2007",
+                office2007Description: "Office 2007 — старая версия Microsoft Office.",
+                office2007Download: "Скачать Office 2007",
+                office2024Title: "Office 2024",
+                office2024Description: "Office 2024 — последняя версия Microsoft Office с новейшими функциями и улучшениями.",
+                office2024Download: "Скачать Office 2024",
+                olderVersionsShow: "Старые версии",
+                olderVersionsHide: "Скрыть старые версии",
+                githubTitle: "GitHub",
+                githubDescription: "Посетите GitHub, чтобы найти репозиторий проекта OffDep или опубликовать его.",
+                githubOpen: "Открыть GitHub",
+                contactTitle: "Контакты",
+                contactDescription: "Email: offdep.support@gmail.com",
+                privacyTitle: "Политика конфиденциальности",
+                privacyLink: "Политика конфиденциальности",
+                privacyP1: "OffDep — информационный сайт. Для использования сайта не требуется создавать аккаунт, и мы не продаём и не сдаём в аренду личные данные.",
+                privacyP2: "Когда вы посещаете сайт, мы не собираем личные данные, такие как имя или электронная почта, если только вы не свяжетесь с нами напрямую через адрес электронной почты, указанный на странице Контакты.",
+                privacyP3: "Некоторые сторонние сервисы, используемые для загрузки файлов или хостинга (например, Google Drive или другие внешние ссылки), могут иметь собственные правила конфиденциальности. Мы рекомендуем ознакомиться с их политикой перед передачей личной информации.",
+                privacyP4: "Мы можем использовать стандартные журналы сервера или аналитику хостинга для поддержки сайта, предотвращения злоупотреблений и улучшения надёжности. Эти журналы используются только в операционных целях и не используются для создания личных профилей.",
+                privacyP5: "Если вы свяжетесь с OffDep по указанному адресу, мы будем использовать эту информацию только для ответа на ваше сообщение и поддержки.",
+                privacyP6: "Мы можем время от времени обновлять эту политику. Последняя версия всегда будет доступна на этой странице.",
+                privacyP7: "Скачивая любой продукт Office, вы соглашаетесь с Политикой конфиденциальности.",
+                officeLicensingNote: "OffDep не продаёт продукты Office — этот проект создан из ностальгии и для справки о старых программах. Microsoft Office является лицензируемым программным обеспечением и требует действующей лицензии и активации согласно условиям Microsoft. Напишите мне в личные сообщения, если нужна помощь с установкой или активацией легально приобретённой копии.",
+                privacyDiscordNote: "Я не рекламирую свой сервер Discord. Если вы присоединитесь, для меня это будет очень важно.",
+                 privacyWarning: "Этот сайт НЕ создан корпорацией Microsoft Corporation®!",
+                creditsTitle: "Создатели",
+                creditsDescription: "OffDep — это фан-проект, вдохновлённый классическим оформлением Office и информацией о версиях и установщиках Office.",
+                discordTitle: "Discord",
+                discordDescription: "Присоединяйтесь к сообществу OffDep в Discord.",
+                discordJoin: "Присоединиться к Discord",
+                donateTitle: "Поддержать проект",
+                donateDescription: "Если вам нравится OffDep и вы хотите поддержать его развитие, сделайте пожертвование.",
+                donateButton: "Пожертвовать",
+                clippyTitle: "Похоже, вы ищете классический Office!",
+                clippyDescription: "Нужна помощь с установкой или хотите пообщаться с другими поклонниками ретро?",
+                clippyJoin: "Присоединиться к Discord",
+                clippyClose: "Закрыть",
+                footer: "© OffDep 2026. Проект не создан корпорацией Microsoft®."
+            },
+            de: {
+                pageTitle: "OffDep",
+                mainNavigation: "Hauptnavigation",
+                languageSelectorLabel: "Sprache auswählen",
+                loadingBrand: "OffDep",
+                loadingStatus: "OffDep wird geladen...",
+                redirecting: "Weiterleitung",
+                navInfo: "Informationen",
+                navNews: "Neuigkeiten",
+                navDownload: "Download",
+                navContact: "Kontakt",
+                navPrivacy: "Datenschutzerklärung",
+                navCredits: "Mitwirkende",
+                navDonate: "Unterstützen❤️",
+                newsTitle: "Neuigkeiten",
+                newsV100Date: "Am 9. November 2026 wurde die OffDep-Website-Version 1.0.0 offiziell veröffentlicht.",
+                newsDesignMinimalist: "Design - Minimalistisch",
+                newsV101Date: "Am 15. November 2026 wurde die OffDep-Website-Version 1.0.1 veröffentlicht.",
+                newsDesignAero: "Design - Aero 2007",
+                newsV101Tabs: "Tabs - Datenschutzerklärung und Mitwirkende wurden hinzugefügt.",
+                newsV110Date: "Am 17. November 2026 wurde die OffDep-Website-Version 1.1.0 veröffentlicht.",
+                newsV110EasterEggs: "Ostereier - Ein BSOD erscheint jetzt nach fünf Klicks auf den OffDep-Titel. Clippy erscheint außerdem, wenn man 15 Sekunden auf einem beliebigen Tab bleibt.",
+                newsV200Date: "Am 20. November 2026 wurde die OffDep-Website-Version 2.0 veröffentlicht.",
+                newsV200EasterEggs: "Ostereier - Neues Easter Egg: Wechsle zu Ukrainisch und klicke auf die Schaltfläche „не натискати“, um das Lied „Ой хто п'є, тому наливайте“ abzuspielen.",
+                newsV210Date: "Am 21. November 2026 wurde die OffDep-Website-Version 2.1 veröffentlicht.",
+                newsV210TabsPrefix: "Tabs - Der News-Tab wurde hinzugefügt.",
+                heroImageAlt: "Office-Bildschirm mit der Meldung „Wir bereiten alles vor“",
+                heroTagline: "Brauchst du kostenloses Office? Alt? Klassisch? Dann lies OffDep.",
+                homeTitle: "Willkommen bei OffDep",
+                homeDescription: "Wähle oben einen Tab, um die Website zu erkunden.",
+                downloadForWindows: "Für Windows herunterladen",
+                infoTitle: "Informationen",
+                infoDescription: "OffDep bietet Informationen zu Office-Software und ihren Versionen.",
+                office2013Title: "Office 2013",
+                office2013Description: "Office 2013 ist eine 2013 veröffentlichte Version von Microsoft Office. Sie umfasst Word 2013, Excel 2013, PowerPoint 2013, Outlook 2013 und Lync 2013 (der nicht mehr funktioniert).",
+                office2013Download: "Office 2013 herunterladen",
+                office2016Title: "Office 2016",
+                office2016Description: "Office 2016 ist eine 2015 veröffentlichte Version von Microsoft Office. Sie umfasst Word 2016, Excel 2016, PowerPoint 2016 Outlook 2016 und Skype For Business 2016 (der nicht mehr funktioniert).",
+                office2016Download: "Office 2016 herunterladen",
+                office2019Title: "Office 2019",
+                office2019Description: "Office 2019 ist eine 2018 veröffentlichte Version von Microsoft Office. Sie umfasst Word 2019, Excel 2019, PowerPoint 2019, Outlook 2019 und Skype For Business 2019 (der nicht mehr funktioniert).",
+                office2019Download: "Office 2019 herunterladen",
+                office2021Title: "Office 2021",
+                office2021Description: "Office 2021 ist eine 2020 vorletzte veröffentlichte Version von Microsoft Office. Sie umfasst Word 2021, Excel 2021, PowerPoint 2021 Outlook 2021, und Skype For Business 2021 (der nicht mehr funktioniert).",
+                office2021Download: "Office 2021 herunterladen",
+                office2007Title: "Office 2007",
+                office2007Description: "Office 2007 ist eine ältere Version von Microsoft Office.",
+                office2007Download: "Office 2007 herunterladen",
+                office2024Title: "Office 2024",
+                office2024Description: "Office 2024 ist die neueste Version von Microsoft Office mit den aktuellsten Funktionen und Verbesserungen.",
+                office2024Download: "Office 2024 herunterladen",
+                olderVersionsShow: "Ältere Versionen",
+                olderVersionsHide: "Ältere Versionen ausblenden",
+                githubTitle: "GitHub",
+                githubDescription: "Besuche GitHub, um das OffDep-Projektrepository zu finden oder zu veröffentlichen.",
+                githubOpen: "GitHub öffnen",
+                contactTitle: "Kontakt",
+                contactDescription: "Email: offdep.support@gmail.com",
+                privacyTitle: "Datenschutzerklärung",
+                privacyLink: "Datenschutzerklärung",
+                privacyP1: "OffDep ist eine Informationswebsite. Für die Nutzung der Website ist keine Kontoerstellung erforderlich, und wir verkaufen oder vermieten keine personenbezogenen Daten.",
+                privacyP2: "Beim Besuch der Website erfassen wir keine personenbezogenen Daten wie Namen oder E-Mail-Adressen, es sei denn, Sie kontaktieren uns direkt über die auf der Kontaktseite angegebene E-Mail-Adresse.",
+                privacyP3: "Einige Drittanbieter-Dienste, die zum Bereitstellen von Downloads oder zum Hosten von Dateien verwendet werden (z. B. Google Drive oder andere externe Links), können eigene Datenschutzrichtlinien haben. Wir empfehlen, diese vor dem Einreichen persönlicher Informationen zu prüfen.",
+                privacyP4: "Wir können Standard-Serverprotokolle oder Hosting-Analysen verwenden, um die Website zu betreiben, Missbrauch zu verhindern und die Zuverlässigkeit zu verbessern. Diese Protokolle werden nur für operative Zwecke verwendet und nicht zur Erstellung persönlicher Profile verwendet.",
+                privacyP5: "Wenn Sie OffDep über die oben genannte Adresse kontaktieren, verwenden wir diese Informationen nur, um auf Ihre Nachricht und Ihren Supportanfrage zu antworten.",
+                privacyP6: "Wir können diese Richtlinie von Zeit zu Zeit aktualisieren. Die neueste Version ist jederzeit auf dieser Seite verfügbar.",
+                privacyP7: "Wenn Sie ein Office-Produkt herunterladen, stimmen Sie dieser Datenschutzerklärung zu.",
+                officeLicensingNote: "OffDep verkauft keine Office-Produkte; dieses Projekt dient der Nostalgie und Information über ältere Software. Microsoft Office ist lizenzierte Software und erfordert gemäß den Bedingungen von Microsoft eine gültige Lizenz und Aktivierung. Kontaktiere mich privat, wenn du Hilfe bei der Installation oder Aktivierung einer rechtmäßig lizenzierten Kopie benötigst.",
+                privacyDiscordNote: "Ich werbe nicht für meinen Discord-Server. Wenn du beitrittst, würde mir das viel bedeuten.",
+                privacyWarning: "Diese Website wurde NICHT von Microsoft Corporation® erstellt!",
+                creditsTitle: "Mitwirkende",
+                creditsDescription: "OffDep ist ein Fan-Projekt, das von klassischem Office-Design und Support-Inhalten zu Office-Installern und Versionsinformationen inspiriert ist.",
+                discordTitle: "Discord",
+                discordDescription: "Tritt der OffDep-Community auf Discord bei.",
+                discordJoin: "Discord beitreten",
+                donateTitle: "Projekt unterstützen",
+                donateDescription: "Wenn dir OffDep gefällt und du die Entwicklung unterstützen möchtest, kannst du spenden.",
+                donateButton: "Spenden",
+                clippyTitle: "Sie suchen anscheinend nach klassischem Office!",
+                clippyDescription: "Möchten Sie Hilfe bei der Installation oder einfach mit anderen Retro-Fans zusammen sein?",
+                clippyJoin: "Unserem Discord beitreten",
+                clippyClose: "Schließen",
+                footer: "© OffDep 2026. Nicht von der Microsoft Corporation® erstellt."
+            },
+            uk: {
+                pageTitle: "OffDep",
+                mainNavigation: "Головна навігація",
+                languageSelectorLabel: "Вибрати мову",
+                loadingBrand: "OffDep",
+                loadingStatus: "Завантаження OffDep...",
+                redirecting: "Перенапрямок",
+                navInfo: "Інформація",
+                navNews: "Новини",
+                navDownload: "Завантажити",
+                navContact: "Контакти",
+                navPrivacy: "Політика конфіденційності",
+                navCredits: "Подяки",
+                navDonate: "Підтримати❤️",
+                newsTitle: "Новини",
+                newsV100Date: "9 листопада 2026 року версія сайту OffDep 1.0.0 офіційно стала доступною для всіх.",
+                newsDesignMinimalist: "Дизайн — мінімалістичний",
+                newsV101Date: "15 листопада 2026 року вийшла версія сайту OffDep 1.0.1.",
+                newsDesignAero: "Дизайн — Aero 2007",
+                newsV101Tabs: "Вкладки — додано «Політику конфіденційності» та «Подяки».",
+                newsV110Date: "17 листопада 2026 року вийшла версія сайту OffDep 1.1.0.",
+                newsV110EasterEggs: "Великодки — додано BSOD, який з'являється після п'яти натискань на назву OffDep. Clippy також з'являється, якщо провести 15 секунд на будь-якій вкладці.",
+                newsV200Date: "20 листопада 2026 року вийшла версія сайту OffDep 2.0.",
+                newsV200EasterEggs: "Великодки — додано секрет: перемкніть мову на українську та натисніть кнопку «не натискати», щоб почути пісню «Ой хто п'є, тому наливайте».",
+                newsV210Date: "21 листопада 2026 року вийшла версія сайту OffDep 2.1.",
+                newsV210TabsPrefix: "Вкладки — Додано вкладку News.",
+                heroImageAlt: "Екран Office з написом «Готуємо все до роботи»",
+                heroTagline: "Потрібен безкоштовний Office? Старий? Класичний? Зустрічайте OffDep.",
+                homeTitle: "Ласкаво просимо до OffDep",
+                homeDescription: "Виберіть вкладку вище, щоб переглянути сайт.",
+                downloadForWindows: "Завантажити для Windows",
+                infoTitle: "Інформація",
+                infoDescription: "OffDep надає інформацію про програмне забезпечення Office та його версії.",
+                office2013Title: "Office 2013",
+                office2013Description: "Office 2013 — версія Microsoft Office, випущена у 2013 році. До неї входять Word 2013, Excel 2013, PowerPoint 2013, Outlook 2013 i Lync 2013 (який вже не працює)",
+                office2013Download: "Завантажити Office 2013",
+                office2016Title: "Office 2016",
+                office2016Description: "Office 2016 — версія Microsoft Office, випущена у 2015 році. До неї входять Word 2016, Excel 2016, PowerPoint 2016, Outlook 2016 i Skype для бiзнесу 2016 (закрився у 2025 роцi)",
+                office2016Download: "Завантажити Office 2016",
+                office2019Title: "Office 2019",
+                office2019Description: "Office 2019 — версія Microsoft Office, випущена у 2018 році. До неї входять Word 2019, Excel 2019, PowerPoint 2019, Outlook 2019 i Skype для бiзнесу 2019 (закрився у 2025 роцi)",
+                office2019Download: "Завантажити Office 2019",
+                office2021Title: "Office 2021",
+                office2021Description: "Office 2021 — передостання версія Microsoft Office, випущена у 2020 році. До неї входять Word 2021, Excel 2021, PowerPoint 2021, Outlook 2021 i Skype для бiзнесу 2021 (закрився у 2025 роцi)",
+                office2021Download: "Завантажити Office 2021",
+                office2007Title: "Office 2007",
+                office2007Description: "Office 2007 — стара версія Microsoft Office.",
+                office2007Download: "Завантажити Office 2007",
+                office2024Title: "Office 2024",
+                office2024Description: "Office 2024 — найновіша версія Microsoft Office з актуальними функціями та покращеннями.",
+                office2024Download: "Завантажити Office 2024",
+                olderVersionsShow: "Старіші версії",
+                olderVersionsHide: "Сховати старіші версії",
+                githubTitle: "GitHub",
+                githubDescription: "Відвідайте GitHub, щоб знайти репозиторій проєкту OffDep або опублікувати його.",
+                githubOpen: "Відкрити GitHub",
+                contactTitle: "Контакти",
+                contactDescription: "Email: offdep.support@gmail.com",
+                privacyTitle: "Політика конфіденційності",
+                privacyLink: "Політика конфіденційності",
+                privacyP1: "OffDep — це інформаційний веб-сайт. Для його використання не потрібно створювати обліковий запис, і ми не продаємо та не здаємо в оренду особисті дані.",
+                privacyP2: "Коли ви відвідуєте сайт, ми не збираємо особисті дані, такі як ім'я або електронна пошта, якщо тільки ви не зв'яжетеся з нами безпосередньо через адресу електронної пошти, вказану на сторінці Контакти.",
+                privacyP3: "Деякі сторонні сервіси, які використовуються для розповсюдження завантажень або розміщення файлів (наприклад, Google Drive або інші зовнішні посилання), можуть мати власну політику конфіденційності. Ми рекомендуємо ознайомитися з ними перед передачею особистої інформації.",
+                privacyP4: "Ми можемо використовувати стандартні журнали сервера або аналітику хостингу для підтримки сайту, запобігання зловживанням та покращення надійності. Ці журнали використовуються лише для операційних цілей і не використовуються для створення особистих профілів.",
+                privacyP5: "Якщо ви зв'яжетеся з OffDep за вказаною адресою, ми використовуватимемо цю інформацію лише для відповіді на ваше повідомлення та запит підтримки.",
+                privacyP6: "Ми можемо час від часу оновлювати цю політику. Остання версія завжди буде доступна на цій сторінці.",
+                privacyP7: "Завантажуючи будь-який продукт Office, ви погоджуєтеся з цією Політикою конфіденційності.",
+                officeLicensingNote: "OffDep не продає продукти Office; цей проєкт створено з ностальгією та для довідки про старе програмне забезпечення. Microsoft Office є ліцензійним програмним забезпеченням і потребує чинної ліцензії та активації відповідно до умов Microsoft. Напишіть мені приватно, якщо потрібна допомога з установленням або активацією законно ліцензованої копії.",
+                privacyDiscordNote: "Я не рекламую свій сервер Discord. Якщо ви приєднаєтеся, для мене це буде дуже важливо.",
+                                privacyWarning: "Цей сайт НЕ створений корпорацією Microsoft Corporation®!",
+                creditsTitle: "Подяки",
+                creditsDescription: "OffDep — це фан-проєкт, натхненний класичним оформленням Office та інформацією про версії та інсталятори Office.",
+                discordTitle: "Discord",
+                discordDescription: "Приєднуйтеся до спільноти OffDep у Discord.",
+                discordJoin: "Приєднатися до Discord",
+                donateTitle: "Підтримати проєкт",
+                donateDescription: "Якщо вам подобається OffDep і ви хочете підтримати його розвиток, зробіть пожертву.",
+                donateButton: "Зробити пожертву",
+                clippyTitle: "Схоже, ви шукаєте класичний Office!",
+                clippyDescription: "Потрібна допомога з встановленням чи просто хочете поспілкуватися з іншими шанувальниками ретро?",
+                clippyJoin: "Приєднатися до нашого Discord",
+                clippyClose: "Закрити",
+                footer: "© OffDep 2026. Проєкт не створений корпорацією Microsoft®."
+            },
+            kk: {
+                pageTitle: "OffDep",
+                mainNavigation: "Негізгі мәзір",
+                languageSelectorLabel: "Тілді таңдау",
+                loadingBrand: "OffDep",
+                loadingStatus: "OffDep жүктелуде...",
+                redirecting: "Бағыттау",
+                navInfo: "Ақпарат",
+                navNews: "Жаңалықтар",
+                navDownload: "Жүктеп алу",
+                navContact: "Байланыс",
+                navPrivacy: "Құпиялылық саясаты",
+                navCredits: "Қосқан адамдар",
+                navDonate: "Қолдау көрсету❤️",
+                newsTitle: "Жаңалықтар",
+                newsV100Date: "2026 жылғы 9 қарашада OffDep сайтының 1.0.0 нұсқасы ресми түрде көпшілікке қолжетімді болды.",
+                newsDesignMinimalist: "Дизайн - минималистік",
+                newsV101Date: "2026 жылғы 15 қарашада OffDep сайтының 1.0.1 нұсқасы шықты.",
+                newsDesignAero: "Дизайн - Aero 2007",
+                newsV101Tabs: "Қойындылар - Құпиялылық саясаты мен Қосқан адамдар беттері қосылды.",
+                newsV110Date: "2026 жылғы 17 қарашада OffDep сайтының 1.1.0 нұсқасы шықты.",
+                newsV110EasterEggs: "Құпия мүмкіндіктер - OffDep атауын бес рет басқанда BSOD экраны пайда болады. Кез келген қойындыда 15 секунд болғаннан кейін Clippy де пайда болады.",
+                newsV200Date: "2026 жылғы 20 қарашада OffDep сайтының 2.0 нұсқасы шықты.",
+                newsV200EasterEggs: "Құпия мүмкіндіктер - жаңа құпия: украин тіліне ауысып, «не натискати» түймесін басыңыз, сонда «Ой хто п'є, тому наливайте» әні ойнатылады.",
+                newsV210Date: "2026 жылғы 21 қарашада OffDep сайтының 2.1 нұсқасы шықты.",
+                newsV210TabsPrefix: "Қойындылар - News қойындысы қосылды.",
+                heroImageAlt: "Office экранында «Барлығын дайындап жатырмыз» деген жазу",
+                heroTagline: "Тегін Office керек пе? Ескі ме? Классикалық па? OffDep-ке қош келдіңіз.",
+                homeTitle: "OffDep сайтына қош келдіңіз",
+                homeDescription: "Сайтты көру үшін жоғарыдағы бөлімді таңдаңыз.",
+                downloadForWindows: "Windows үшін жүктеп алу",
+                infoTitle: "Ақпарат",
+                infoDescription: "OffDep Office бағдарламалары мен олардың нұсқалары туралы ақпарат береді.",
+                office2013Title: "Office 2013",
+                office2013Description: "Office 2013 — 2013 жылы шыққан Microsoft Office нұсқасы. Оның құрамына Word 2013, Excel 2013, PowerPoint 2013, Outlook 2013 және Lync 2013 (енді жұмыс істемейтін)",
+                office2013Download: "Office 2013 нұсқасын жүктеп алу",
+                office2016Title: "Office 2016",
+                office2016Description: "Office 2016 — 2015 жылы шыққан Microsoft Office нұсқасы. Оның құрамына Word 2016, Excel 2016, PowerPoint 2016, Outlook 2016 және Skype бизнес үшін 2016 (2025 жылы жабылады)",
+                office2016Download: "Office 2016 нұсқасын жүктеп алу",
+                office2019Title: "Office 2019",
+                office2019Description: "Office 2019 — 2018 жылы шыққан Microsoft Office нұсқасы. Оның құрамына Word 2019, Excel 2019, PowerPoint 2019, Outlook 2019 және Skype бизнес үшін 2019 (2025 жылы жабылады)",
+                office2019Download: "Office 2019 нұсқасын жүктеп алу",
+                office2021Title: "Office 2021",
+                office2021Description: "Office 2021 — 2020 соңғының алдындағы жылы шыққан Microsoft Office нұсқасы. Оның құрамына Word 2021, Excel 2021, PowerPoint 2021, Outlook 2021 және Skype бизнес үшін 2021 (2025 жылы жабылады)",
+                office2021Download: "Office 2021 нұсқасын жүктеп алу",
+                office2007Title: "Office 2007",
+                office2007Description: "Office 2007 — Microsoft Office-тің ескі нұсқасы.",
+                office2007Download: "Office 2007 нұсқасын жүктеп алу",
+                office2024Title: "Office 2024",
+                office2024Description: "Office 2024 — жаңа мүмкіндіктері мен жақсартулары бар Microsoft Office-тің ең соңғы нұсқасы.",
+                office2024Download: "Office 2024 нұсқасын жүктеп алу",
+                olderVersionsShow: "Ескі нұсқалар",
+                olderVersionsHide: "Ескі нұсқаларды жасыру",
+                githubTitle: "GitHub",
+                githubDescription: "OffDep жобасының репозиторийін табу немесе жариялау үшін GitHub сайтына өтіңіз.",
+                githubOpen: "GitHub сайтын ашу",
+                contactTitle: "Байланыс",
+                contactDescription: "Email: offdep.support@gmail.com",
+                privacyTitle: "Құпиялылық саясаты",
+                privacyLink: "Құпиялылық саясаты",
+                privacyP1: "OffDep — ақпараттық сайт. Сайтты пайдалану үшін аккаунт құру қажет емес, және біз жеке деректерді сатпаймыз немесе жалға бермейміз.",
+                privacyP2: "Сайтқа кірген кезде біз сіздің аты-жөні немесе электрондық поштасы сияқты жеке деректерді жинамаймыз, егер сіз бізге Контакты бетінде көрсетілген электрондық пошта арқылы тікелей жаза қоймасаңыз.",
+                privacyP3: "Жүктемелерді тарату немесе файлдарды орналастыру үшін пайдаланылатын кейбір үшінші тарап қызметтерінде (мысалы, Google Drive немесе басқа сыртқы сілтемелер) өздерінің құпиялылық саясаттары болуы мүмкін. Жеке ақпаратты жібермес бұрын олардың саясаттарымен танысуды ұсынамыз.",
+                privacyP4: "Біз сайтты қолдау, теріс пайдалану арқылы зақымдануды болдырмау және қауіпсіздікті жақсарту үшін стандартты сервер журналдарын немесе хостинг аналитикасын пайдалана аламыз. Бұл журналдар тек жұмыс мақсаттарына арналған және жеке профильдер жасау үшін пайдаланылмайды.",
+                privacyP5: "Егер сіз OffDep-ке жоғарыдағы адреспен хабарлассаңыз, біз бұл ақпаратты тек сіздің хабарламаңызға және қолдау сұрауыңызға жауап беру үшін ғана қолданамыз.",
+                privacyP6: "Біз бұл саясатты уақыт өте келе жаңартамыз. Соңғы нұсқасын бұл бетте әрқашан таба аласыз.",
+                privacyP7: "Кез келген Office өнімін жүктеп алу арқылы сіз осы Құпиялылық саясатына келісесіз.",
+                officeLicensingNote: "OffDep Office өнімдерін сатпайды; бұл жоба ескі бағдарламаларға деген сағыныш пен олар туралы ақпарат үшін жасалған. Microsoft Office лицензияланатын бағдарламалық құрал және Microsoft шарттарына сәйкес жарамды лицензия мен белсендіруді қажет етеді. Заңды лицензияланған көшірмені орнату немесе белсендіру бойынша көмек керек болса, маған жеке хабарласыңыз.",
+                privacyDiscordNote: "Мен Discord серверімді жарнамаламаймын. Егер қосылсаңыз, бұл мен үшін үлкен қуаныш болады.",
+                privacyWarning: "Бұл сайт Microsoft Corporation® компаниясы жасаған ЕМЕС!",
+                creditsTitle: "Қосқан адамдар",
+                creditsDescription: "OffDep — классикалық Office стилі мен Office орнатқыштары мен нұсқалар туралы ақпараттан шабыттанған фан-проект.",
+                discordTitle: "Discord",
+                discordDescription: "Discord-тағы OffDep қауымдастығына қосылыңыз.",
+                discordJoin: "Discord-қа қосылу",
+                donateTitle: "Жобаны қолдау",
+                donateDescription: "OffDep сізге ұнаса және оның дамуына көмектескіңіз келсе, қайырымдылық жасаңыз.",
+                donateButton: "Қайырымдылық жасау",
+                clippyTitle: "Сіз классикалық Office іздеп тұрған сияқтысыз!",
+                clippyDescription: "Орнатуға көмек керек пе немесе басқа ретро әуесқойлармен қауымдасқыларыңыз келе ме?",
+                clippyJoin: "Біздің Discord-қа қосылу",
+                clippyClose: "Жабу",
+                footer: "© OffDep 2026. Жобаны Microsoft® корпорациясы жасамаған."
+            },
+            bg: {
+                pageTitle: "OffDep",
+                mainNavigation: "Основна навигация",
+                languageSelectorLabel: "Изберете език",
+                loadingBrand: "OffDep",
+                loadingStatus: "OffDep се зарежда...",
+                redirecting: "Пренасочване",
+                navInfo: "Информация",
+                navNews: "Новини",
+                navDownload: "Изтегляне",
+                navContact: "Контакт",
+                navPrivacy: "Политика за поверителност",
+                navCredits: "Заслуги",
+                navDonate: "Подкрепи❤️",
+                newsTitle: "Новини",
+                newsV100Date: "На 9 ноември 2026 г. версия 1.0.0 на сайта OffDep беше официално отворена за всички.",
+                newsDesignMinimalist: "Дизайн - минималистичен",
+                newsV101Date: "На 15 ноември 2026 г. беше пусната версия 1.0.1 на сайта OffDep.",
+                newsDesignAero: "Дизайн - Aero 2007",
+                newsV101Tabs: "Раздели - Добавени са Политика за поверителност и Заслуги.",
+                newsV110Date: "На 17 ноември 2026 г. беше пусната версия 1.1.0 на сайта OffDep.",
+                newsV110EasterEggs: "Тайни - Добавен е BSOD, който се появява след пет щраквания върху заглавието OffDep. Clippy също се появява след 15 секунди в който и да е раздел.",
+                newsV200Date: "На 20 ноември 2026 г. беше пусната версия 2.0 на сайта OffDep.",
+                newsV200EasterEggs: "Тайни - Добавена е тайна: превключете на украински език и натиснете бутона „не натискати“, за да чуете песента „Ой хто п'є, тому наливайте“.",
+                newsV210Date: "На 21 ноември 2026 г. беше пусната версия 2.1 на сайта OffDep.",
+                newsV210TabsPrefix: "Раздели - Добавен е раздел News.",
+                heroImageAlt: "Екран на Office със съобщение „Подготвяме всичко“",
+                heroTagline: "Нуждаете се от безплатен Office? Стар? Класически? Запознайте се с OffDep.",
+                homeTitle: "Добре дошли в OffDep",
+                homeDescription: "Изберете раздел по-горе, за да разгледате сайта.",
+                downloadForWindows: "Изтегляне за Windows",
+                infoTitle: "Информация",
+                infoDescription: "OffDep предоставя информация за софтуера Office и неговите версии.",
+                office2013Title: "Office 2013",
+                office2013Description: "Office 2013 е версия на Microsoft Office, издадена през 2013 г. Тя включва Word 2013, Excel 2013, PowerPoint 2013, Outlook 2013 и Lync 2013 (който вече не работи).",
+                office2013Download: "Изтегляне на Office 2013",
+                office2016Title: "Office 2016",
+                office2016Description: "Office 2016 е версия на Microsoft Office, издадена през 2015 г. Тя включва Word 2016, Excel 2016, PowerPoint 2016, Outlook 2016 и Skype за бизнес 2016 (затворен е през 2025 година).",
+                office2016Download: "Изтегляне на Office 2016",
+                office2019Title: "Office 2019",
+                office2019Description: "Office 2019 е версия на Microsoft Office, издадена през 2018 г. Тя включва Word 2019, Excel 2019, PowerPoint 2019, Outlook 2019 и Skype за бизнес 2019 (затворен е през 2025 година).",
+                office2019Download: "Изтегляне на Office 2019",
+                office2021Title: "Office 2021",
+                office2021Description: "Office 2021 е предпоследна версия на Microsoft Office, издадена през 2020 г. Тя включва Word 2021, Excel 2021, PowerPoint 2021, Outlook 2021 и Skype за бизнес 2021 (затворен е през 2025 година).",
+                office2021Download: "Изтегляне на Office",
+                office2007Title: "Office 2007",
+                office2007Description: "Office 2007 е по-стара версия на Microsoft Office.",
+                office2007Download: "Изтегляне на Office 2007",
+                office2024Title: "Office 2024",
+                office2024Description: "Office 2024 е най-новата версия на Microsoft Office с най-актуалните функции и подобрения.",
+                office2024Download: "Изтегляне на Office 2024",
+                olderVersionsShow: "По-стари версии",
+                olderVersionsHide: "Скриване на по-старите версии",
+                githubTitle: "GitHub",
+                githubDescription: "Посетете GitHub, за да намерите или публикувате хранилището на проекта OffDep.",
+                githubOpen: "Отваряне на GitHub",
+                contactTitle: "Контакт",
+                contactDescription: "Email: offdep.support@gmail.com",
+                privacyTitle: "Политика за поверителност",
+                privacyLink: "Политика за поверителност",
+                privacyP1: "OffDep е информационен уебсайт. Не изискваме създаване на акаунт и не продаваме или отдавате под наем лична информация.",
+                privacyP2: "Когато посещавате сайта, ние не събираме лично идентифицируеми данни като имена или имейли, освен ако не се свържете с нас директно чрез имейла, посочен на страницата Контакт.",
+                privacyP3: "Някои трети страни услуги, използвани за разпространение на изтегляния или хостинг на файлове (като Google Drive или други външни връзки), могат да имат свои собствени правила за поверителност. Препоръчваме да ги прегледате, преди да предоставите лична информация.",
+                privacyP4: "Можем да използваме стандартни логове на сървъра или анализи на хостинга, за да поддържаме сайта, да предотвратяваме злоупотреби и да подобряваме надеждността. Тези логове се използват само за оперативни цели и не се използват за създаване на лични профили.",
+                privacyP5: "Ако се свържете с OffDep по посочения адрес, ще използваме тази информация само, за да отговорим на вашето съобщение и искане за поддръжка.",
+                privacyP6: "Може да актуализираме тази политика от време на време. Най-новата версия винаги ще бъде налична на тази страница.",
+                privacyP7: "Когато изтегляте който и да е продукт на Office, вие се съгласявате с тази Политика за поверителност.",
+                officeLicensingNote: "OffDep не продава продукти на Office; проектът е създаден от носталгия и за информация относно по-стар софтуер. Microsoft Office е лицензиран софтуер и изисква валиден лиценз и активиране съгласно условията на Microsoft. Свържете се с мен лично за помощ с инсталирането или активирането на законно лицензирано копие.",
+                privacyDiscordNote: "Не рекламирам своя Discord сървър. Ако се присъедините, това би означавало много за мен.",
+                privacyWarning: "Този сайт НЕ е създаден от Microsoft Corporation®!",
+                creditsTitle: "Заслуги",
+                creditsDescription: "OffDep е фан-проект, вдъхновен от класическото оформление на Office и информация за инсталатори и версии на Office.",
+                discordTitle: "Discord",
+                discordDescription: "Присъединете се към общността на OffDep в Discord.",
+                discordJoin: "Присъединяване към Discord",
+                donateTitle: "Подкрепете проекта",
+                donateDescription: "Ако харесвате OffDep и искате да подкрепите развитието му, направете дарение.",
+                donateButton: "Дарете",
+                clippyTitle: "Изглежда търсите класически Office!",
+                clippyDescription: "Имате ли нужда от помощ при инсталиране или искате да общувате с други любители на ретро софтуера?",
+                clippyJoin: "Присъединете се към нашия Discord",
+                clippyClose: "Затваряне",
+                footer: "© OffDep 2026. Проектът не е създаден от Microsoft Corporation®."
+            }
+        };
+
+        const localePathLanguages = {
+            en: "en",
+            ru: "ru",
+            de: "de",
+            ua: "uk",
+            kz: "kk",
+            bg: "bg"
+        };
+        const languageLocalePaths = {
+            en: "en",
+            ru: "ru",
+            de: "de",
+            uk: "ua",
+            kk: "kz",
+            bg: "bg"
+        };
+        const localizedViews = new Set(["download", "info", "news", "contact", "credits", "privacy"]);
+
+        function getPathForView(viewId) {
+            if (viewId === "home") {
+                return "/";
+            }
+            const localePath = languageLocalePaths[languageSelector.value];
+            return localizedViews.has(viewId) && localePath
+                ? `/${localePath}/${viewId}`
+                : `/${viewId}`;
+        }
+
+        function updateOlderVersionsToggle() {
+            const selectedTranslations = translations[languageSelector.value] || translations.en;
+            olderVersionsToggle.textContent = olderVersions.hidden
+                ? selectedTranslations.olderVersionsShow
+                : selectedTranslations.olderVersionsHide;
+        }
+
+        function setLanguage(language) {
+            const selectedLanguage = Object.prototype.hasOwnProperty.call(translations, language) ? language : "en";
+            const selectedTranslations = translations[selectedLanguage];
+
+            document.documentElement.lang = selectedLanguage;
+            document.title = selectedTranslations.pageTitle;
+            languageSelector.value = selectedLanguage;
+            viewLinks.forEach((link) => {
+                link.href = getPathForView(link.dataset.view);
+            });
+
+            document.querySelectorAll("[data-i18n]").forEach((element) => {
+                const translation = selectedTranslations[element.dataset.i18n];
+                if (typeof translation !== "string") {
+                    throw new Error(`Missing ${selectedLanguage} translation: ${element.dataset.i18n}`);
+                }
+                element.textContent = translation;
+            });
+
+            document.querySelectorAll("[data-i18n-aria-label]").forEach((element) => {
+                const translation = selectedTranslations[element.dataset.i18nAriaLabel];
+                if (typeof translation !== "string") {
+                    throw new Error(`Missing ${selectedLanguage} translation: ${element.dataset.i18nAriaLabel}`);
+                }
+                element.setAttribute("aria-label", translation);
+            });
+
+            document.querySelectorAll("[data-i18n-alt]").forEach((element) => {
+                const translation = selectedTranslations[element.dataset.i18nAlt];
+                if (typeof translation !== "string") {
+                    throw new Error(`Missing ${selectedLanguage} translation: ${element.dataset.i18nAlt}`);
+                }
+                element.setAttribute("alt", translation);
+            });
+
+            updateOlderVersionsToggle();
+            ukraineButton.hidden = selectedLanguage !== "uk";
+
+            try {
+                window.localStorage.setItem("offdep-language", selectedLanguage);
+            } catch (error) {
+                console.error("Could not save the language preference.", error);
+            }
+        }
+
+        olderVersionsToggle.addEventListener("click", () => {
+            olderVersions.hidden = !olderVersions.hidden;
+            olderVersionsToggle.setAttribute("aria-expanded", String(!olderVersions.hidden));
+            updateOlderVersionsToggle();
+        });
+
+        let initialLanguage = "en";
+        try {
+            const savedLanguage = window.localStorage.getItem("offdep-language");
+            if (Object.prototype.hasOwnProperty.call(translations, savedLanguage)) {
+                initialLanguage = savedLanguage;
+            }
+        } catch (error) {
+            console.error("Could not read the saved language preference.", error);
+        }
+
+        let languageTransitionTimer = null;
+        languageSelector.addEventListener("change", () => {
+            window.clearTimeout(languageTransitionTimer);
+            setLanguage(languageSelector.value);
+            const currentPanel = Array.from(viewPanels).find((panel) => !panel.hidden);
+            if (currentPanel && localizedViews.has(currentPanel.id)) {
+                window.history.replaceState(null, "", getPathForView(currentPanel.id));
+            }
+            showLoadingScreen();
+            languageTransitionTimer = window.setTimeout(() => {
+                hideLoadingScreen();
+                languageTransitionTimer = null;
+            }, 350);
+        });
+        setLanguage(initialLanguage);
+
+        let navigationTransitionTimer = null;
+
+        function showLoadingScreen() {
+            const selectedTranslations = translations[languageSelector.value] || translations.en;
+            loadingBrand.textContent = selectedTranslations.loadingBrand;
+            loadingStatus.textContent = selectedTranslations.loadingStatus;
+            loadingScreen.setAttribute("aria-hidden", "false");
+            document.documentElement.classList.add("is-loading");
+            const clippy = document.getElementById("clippy-helper");
+            if (clippy) {
+                clippy.style.display = "none";
+            }
+        }
+
+        function hideLoadingScreen() {
+            document.documentElement.classList.remove("is-loading");
+            loadingScreen.setAttribute("aria-hidden", "true");
+            const clippy = document.getElementById("clippy-helper");
+            if (clippy && clippyShouldBeVisible) {
+                clippy.style.display = "flex";
+            }
+        }
+
+        function showView(viewId, updateHistory) {
+            let selectedPanel = document.getElementById(viewId);
+            if (!selectedPanel || !selectedPanel.hasAttribute("data-view-panel")) {
+                viewId = "home";
+                selectedPanel = document.getElementById(viewId);
+            }
+
+            viewPanels.forEach((panel) => {
+                panel.hidden = panel !== selectedPanel;
+            });
+
+            viewLinks.forEach((link) => {
+                if (link.closest(".main-nav")) {
+                    if (link.dataset.view === viewId) {
+                        link.setAttribute("aria-current", "page");
+                    } else {
+                        link.removeAttribute("aria-current");
+                    }
+                }
+            });
+
+            if (updateHistory) {
+                const nextUrl = getPathForView(viewId);
+                const currentUrl = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+                if (currentUrl !== nextUrl) {
+                    window.history.pushState(null, "", nextUrl);
+                }
+            }
+        }
+
+        function navigateToView(viewId, updateHistory) {
+            window.clearTimeout(navigationTransitionTimer);
+
+            const currentPanel = Array.from(viewPanels).find((panel) => !panel.hidden);
+            if (!loadingViews.has(viewId) || !currentPanel || currentPanel.id === viewId) {
+                hideLoadingScreen();
+                showView(viewId, updateHistory);
+                return;
+            }
+
+            showLoadingScreen();
+            navigationTransitionTimer = window.setTimeout(() => {
+                showView(viewId, updateHistory);
+                hideLoadingScreen();
+                navigationTransitionTimer = null;
+            }, 350);
+        }
+
+        viewLinks.forEach((link) => {
+            link.addEventListener("click", (event) => {
+                event.preventDefault();
+                navigateToView(link.dataset.view, true);
+            });
+        });
+
+        function getViewFromLocation() {
+            const route = window.location.pathname.replace(/\/+$/, "").slice(1).toLowerCase();
+            const hashRoute = window.location.hash.slice(1).toLowerCase();
+            const queryRoute = new URLSearchParams(window.location.search).get("view")?.toLowerCase();
+            const [localePath, localizedView] = route.split("/");
+            const localizedLanguage = localePathLanguages[localePath];
+            if (localizedLanguage && localizedViews.has(localizedView)) {
+                const localizedPanel = document.getElementById(localizedView);
+                if (localizedPanel && localizedPanel.hasAttribute("data-view-panel")) {
+                    setLanguage(localizedLanguage);
+                    return localizedView;
+                }
+            }
+            const aliases = {
+                privacypolicy: "privacy",
+                "privacy-policy": "privacy"
+            };
+            const requestedView = aliases[route] || aliases[queryRoute] || queryRoute || aliases[hashRoute] || hashRoute || (route === "index.html" ? "home" : route) || "home";
+            const selectedPanel = document.getElementById(requestedView);
+            return selectedPanel && selectedPanel.hasAttribute("data-view-panel") ? requestedView : "not-found";
+        }
+
+        window.addEventListener("popstate", () => navigateToView(getViewFromLocation(), false));
+
+        const initialView = getViewFromLocation();
+        if (new URLSearchParams(window.location.search).has("view")) {
+            window.history.replaceState(null, "", getPathForView(initialView));
+        }
+        showView(initialView, false);
+    </script>
+    <!-- Скрит екран за Windows XP BSOD пасхалката -->
+<div id="xp-bsod" onclick="closeBSOD()" style="display: none;">
+  <div class="bsod-content">
+    <p>A problem has been detected and OffDep has been shut down to prevent damage to your nostalgia.</p>
+    <br>
+    <p>CRITICAL_PROCESS_DIED</p>
+    <br>
+    <p>If this is the first time you've seen this Stop error screen, restart your browser. If this screen appears again, follow these steps:</p>
+    <br>
+    <p>Check to make sure you have joined our Discord community for classic Office builds and support. If problems continue, try pressing the green Download button instead of closing the window.</p>
+    <br>
+    <p>Technical information:</p>
+    <p>*** STOP: 0x000000XP (0xOFFDEP26, 0x00000000, 0x00000000, 0x00000000)</p>
+    <br><br>
+    <p class="bsod-blink">Click anywhere or press any key to return to OffDep...</p>
+  </div>
+</div>
+
+<style>
+  #xp-bsod {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #0000AA;
+    color: #FFFFFF;
+    font-family: 'Lucida Console', 'Courier New', monospace;
+    font-size: 16px;
+    line-height: 1.5;
+    z-index: 999999;
+    padding: 40px;
+    box-sizing: border-box;
+    cursor: pointer;
+    user-select: none;
+  }
+  .bsod-content {
+    max-width: 800px;
+  }
+  .bsod-blink {
+    animation: blink 1s infinite;
+  }
+  @keyframes blink {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+  }
+</style>
+
+<script>
+  function triggerBSOD() {
+    document.getElementById('xp-bsod').style.display = 'block';
+  }
+
+  function closeBSOD() {
+    document.getElementById('xp-bsod').style.display = 'none';
+  }
+
+  // Затваряне и при натискане на произволен клавиш
+  document.addEventListener('keydown', function() {
+    const bsod = document.getElementById('xp-bsod');
+    if (bsod && bsod.style.display === 'block') {
+      closeBSOD();
+    }
+  });
+</script>
+<!-- Пасхалка Кламерчо (Clippy) -->
+<div id="ukraine-surprise" aria-hidden="true">
+  <img src="pecnya.jpg" alt="">
+</div>
+
+<div id="clippy-helper" style="display: none;">
+  <div class="clippy-bubble">
+    <span class="clippy-close" onclick="hideClippy()" aria-label="Close" data-i18n-aria-label="clippyClose">×</span>
+    <p><strong data-i18n="clippyTitle">It looks like you're looking for classic Office!</strong></p>
+    <p data-i18n="clippyDescription">Would you like help with installation or just want to hang out with other retro fans?</p>
+    <a href="https://discord.gg/8RZrkevuxg" target="_blank" rel="noopener noreferrer" class="clippy-btn" data-i18n="clippyJoin">Join our Discord</a>
+  </div>
+  
+  <!-- Оригиналната картинка с анимация -->
+  <img src="clippy.png" alt="Clippy" class="clippy-real" onclick="clippyBounce()">
+</div>
+
+<style>
+  #ukraine-button {
+    flex: 0 0 auto;
+    margin-left: 6px;
+    padding: 11px 15px;
+    border: 0;
+    border-radius: 8px;
+    background: #d71920;
+    color: #fff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color .2s ease, background-color .2s ease;
+  }
+
+  #ukraine-button:hover {
+    background: #b10f16;
+  }
+
+  #ukraine-surprise {
+    position: fixed;
+    z-index: 99999;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: #000;
+  }
+
+  #ukraine-surprise.is-visible {
+    display: flex;
+  }
+
+  #ukraine-surprise img {
+    width: 100vw;
+    height: 100vh;
+    object-fit: fill;
+  }
+
+  #clippy-helper {
+    position: fixed;
+    bottom: 20px;
+    right: 25px;
+    z-index: 99998;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    font-family: 'Tahoma', sans-serif;
+    animation: clippyPop 0.4s ease-out;
+  }
+
+  .clippy-bubble {
+    background-color: #FFFFE1;
+    border: 1px solid #000000;
+    border-radius: 8px;
+    padding: 12px 15px;
+    width: 240px;
+    box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.25);
+    margin-bottom: 10px;
+    position: relative;
+    font-size: 12px;
+    color: #000000;
+    line-height: 1.4;
+  }
+
+  .clippy-bubble::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    right: 35px;
+    border-width: 10px 10px 0;
+    border-style: solid;
+    border-color: #FFFFE1 transparent;
+    display: block;
+    width: 0;
+  }
+
+  .clippy-bubble::before {
+    content: '';
+    position: absolute;
+    bottom: -11px;
+    right: 34px;
+    border-width: 11px 11px 0;
+    border-style: solid;
+    border-color: #000000 transparent;
+    display: block;
+    width: 0;
+  }
+
+  .clippy-close {
+    position: absolute;
+    top: 4px;
+    right: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    color: #555;
+  }
+
+  .clippy-close:hover {
+    color: #000;
+  }
+
+  .clippy-btn {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 5px 10px;
+    background: linear-gradient(to bottom, #ffffff 0%, #e1e1e1 100%);
+    border: 1px solid #707070;
+    border-radius: 3px;
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 11px;
+  }
+
+  .clippy-btn:hover {
+    border-color: #003c74;
+    background: linear-gradient(to bottom, #fff0cf 0%, #fdd889 100%);
+  }
+
+  /* Стилове и анимации за истинския Clippy */
+  .clippy-real {
+    width: 95px;
+    height: auto;
+    cursor: pointer;
+    transform-origin: bottom center;
+    animation: clippyIdle 3s ease-in-out infinite;
+    filter: drop-shadow(2px 4px 6px rgba(0, 0, 0, 0.3));
+  }
+
+  .clippy-real:hover {
+    animation: clippyWiggle 0.5s ease-in-out infinite;
+  }
+
+  @keyframes clippyIdle {
+    0%, 100% { transform: rotate(0deg) translateY(0); }
+    50% { transform: rotate(-4deg) translateY(-3px); }
+  }
+
+  @keyframes clippyWiggle {
+    0%, 100% { transform: rotate(0deg) scale(1.05); }
+    25% { transform: rotate(-8deg) scale(1.05); }
+    75% { transform: rotate(8deg) scale(1.05); }
+  }
+
+  .clippy-jump {
+    animation: clippyJumpAnim 0.6s ease !important;
+  }
+
+  @keyframes clippyJumpAnim {
+    0% { transform: translateY(0) scaleY(1); }
+    20% { transform: translateY(5px) scaleY(0.85); }
+    50% { transform: translateY(-25px) rotate(15deg) scaleY(1.1); }
+    80% { transform: translateY(0) scaleY(0.95); }
+    100% { transform: translateY(0) scaleY(1); }
+  }
+
+  @keyframes clippyPop {
+    0% { transform: translateY(50px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+</style>
+
+<script>
+  setLanguage(languageSelector.value);
+
+  setTimeout(function() {
+    const clippy = document.getElementById('clippy-helper');
+    if (clippy && !sessionStorage.getItem('clippyClosed-v2')) {
+      clippyShouldBeVisible = true;
+      if (!document.documentElement.classList.contains('is-loading')) {
+        clippy.style.display = 'flex';
+      }
+    }
+  }, 15000);
+
+  function hideClippy() {
+    document.getElementById('clippy-helper').style.display = 'none';
+    clippyShouldBeVisible = false;
+    sessionStorage.setItem('clippyClosed-v2', 'true');
+  }
+
+  function clippyBounce() {
+    const clippy = document.querySelector('.clippy-real');
+    clippy.classList.remove('clippy-jump');
+    void clippy.offsetWidth;
+    clippy.classList.add('clippy-jump');
+  }
+</script>
+
+<script>
+  const ukraineSurprise = document.getElementById('ukraine-surprise');
+  const ukraineAudio = new Audio('ykpaiHa.mp3');
+  ukraineAudio.loop = true;
+  ukraineAudio.volume = 1;
+
+  function hideUkraineSurprise() {
+    ukraineSurprise.classList.remove('is-visible');
+    ukraineSurprise.setAttribute('aria-hidden', 'true');
+    ukraineAudio.pause();
+    ukraineAudio.currentTime = 0;
+  }
+
+  ukraineButton.addEventListener('click', () => {
+    ukraineSurprise.classList.add('is-visible');
+    ukraineSurprise.setAttribute('aria-hidden', 'false');
+    ukraineAudio.play().catch((error) => {
+      console.error('Could not play the Ukraine surprise audio.', error);
+    });
+  });
+
+  ukraineSurprise.addEventListener('click', hideUkraineSurprise);
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && ukraineSurprise.classList.contains('is-visible')) {
+      hideUkraineSurprise();
+    }
+  });
+</script>
+
+</body>
+</html>
