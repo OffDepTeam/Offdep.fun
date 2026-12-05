@@ -532,7 +532,886 @@ a {
 	}
 }
 
-/* Aero 2007 presentation override */
+.media-center-card {
+	margin: 0 0 30px;
+	padding: clamp(18px, 4vw, 28px);
+	background: linear-gradient(145deg, rgb(236 255 245 / 96%), rgb(204 241 216 / 94%));
+	border: 1px solid #61a879;
+	border-radius: 8px;
+	box-shadow: inset 0 1px rgb(255 255 255 / 90%), 0 5px 16px rgb(35 105 63 / 18%);
+	text-align: center;
+}
+
+.media-center-card h2 {
+	margin: 0 0 18px;
+	color: #205a35;
+}
+
+.media-center-download {
+	display: block;
+	min-height: 48px;
+	margin: 0 auto;
+	padding: 0 26px;
+	color: #fff;
+	background: linear-gradient(180deg, #64d978 0%, #27a944 52%, #168532 100%);
+	border: 1px solid #16752d;
+	border-radius: 6px;
+	box-shadow: inset 0 1px rgb(255 255 255 / 55%), 0 3px 8px rgb(22 106 46 / 28%);
+	font: inherit;
+	font-size: 15px;
+	font-weight: 750;
+	letter-spacing: .04em;
+	text-shadow: 0 1px 2px rgb(0 71 24 / 60%);
+	cursor: pointer;
+}
+
+.media-center-download:hover {
+	background: linear-gradient(180deg, #7be68a 0%, #32bd50 52%, #1c963a 100%);
+	box-shadow: inset 0 1px rgb(255 255 255 / 68%), 0 5px 12px rgb(22 106 46 / 34%);
+}
+
+.media-center-download:active {
+	background: linear-gradient(180deg, #168532 0%, #27a944 100%);
+}
+
+.media-center-image {
+	display: block;
+	max-width: 100vw;
+	max-height: 100vh;
+	max-height: 100dvh;
+	width: auto;
+	height: auto;
+	margin: 0;
+	object-fit: contain;
+}
+
+.media-center-viewer {
+	position: fixed;
+	z-index: 10000;
+	inset: 0;
+	display: grid;
+	width: 100vw;
+	height: 100vh;
+	height: 100dvh;
+	place-items: center;
+	overflow: hidden;
+	background: #000;
+}
+
+.media-center-viewer-open {
+	overflow: hidden;
+}
+
+.media-center-audio-status {
+	position: absolute;
+	right: 16px;
+	bottom: 16px;
+	left: 16px;
+	margin: 0 !important;
+	padding: 10px 14px;
+	color: #fff !important;
+	background: rgb(110 20 16 / 88%);
+	border-radius: 4px;
+	font-size: 14px !important;
+	text-align: center;
+}
+
+button,
+.button-primary,
+.button-download,
+.main-nav a {
+	position: relative;
+	overflow: hidden;
+	isolation: isolate;
+}
+
+button::after,
+.button-primary::after,
+.button-download::after {
+	position: absolute;
+	z-index: 1;
+	top: -55%;
+	bottom: -55%;
+	left: -42%;
+	width: 28%;
+	background: linear-gradient(90deg, transparent, rgb(255 255 255 / 68%), transparent);
+	content: "";
+	pointer-events: none;
+	transform: translateX(-150%) skewX(-22deg);
+	animation: button-light-sweep 3.6s ease-in-out infinite;
+}
+
+.main-nav a::before {
+	position: absolute;
+	z-index: 1;
+	top: -55%;
+	bottom: -55%;
+	left: -42%;
+	width: 28%;
+	background: linear-gradient(90deg, transparent, rgb(255 255 255 / 68%), transparent);
+	content: "";
+	pointer-events: none;
+	transform: translateX(-150%) skewX(-22deg);
+	animation: button-light-sweep 3.6s ease-in-out infinite;
+}
+
+.win7-btn > span {
+	position: relative;
+	z-index: 2;
+}
+
+@keyframes button-light-sweep {
+	0%, 12% {
+		opacity: 0;
+		transform: translateX(-150%) skewX(-22deg);
+	}
+
+	28%, 48% {
+		opacity: .85;
+	}
+
+	72%, 100% {
+		opacity: 0;
+		transform: translateX(520%) skewX(-22deg);
+	}
+}
+
+button:disabled::after,
+.button-primary:disabled::after,
+.button-download:disabled::after {
+	display: none;
+	animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	button::after,
+	.button-primary::after,
+	.button-download::after,
+	.main-nav a::before {
+		display: none;
+		animation: none;
+	}
+}
+
+/* Home page: Windows 7 Aero window */
+.win7-window {
+	overflow: hidden;
+	padding: 0;
+}
+
+.win7-titlebar {
+	position: relative;
+	z-index: 3;
+	display: flex;
+	width: 100%;
+	height: 36px;
+	align-items: center;
+	padding: 3px 5px 3px 10px;
+	color: #fff;
+	background:
+		radial-gradient(ellipse at 28% -20%, rgb(255 255 255 / 96%) 0 12%, rgb(255 255 255 / 28%) 34%, transparent 58%),
+		linear-gradient(180deg, #9ed3ef 0%, #5ba2d0 42%, #2872ad 48%, #3d8bc1 56%, #77afd1 100%);
+	border: 1px solid #2f648d;
+	border-radius: 7px 7px 0 0;
+	box-shadow:
+		inset 0 1px rgb(255 255 255 / 92%),
+		inset 0 -1px rgb(26 86 128 / 70%);
+	font-size: 13px;
+	font-weight: 600;
+	text-shadow: 0 1px 2px #174c70;
+}
+
+.win7-titlebar::after {
+	position: absolute;
+	top: 2px;
+	right: 118px;
+	bottom: 14px;
+	left: 42px;
+	border-radius: 50%;
+	background: linear-gradient(180deg, rgb(255 255 255 / 64%), rgb(255 255 255 / 8%));
+	content: "";
+	pointer-events: none;
+}
+
+.win7-title {
+	position: relative;
+	z-index: 2;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.win7-controls {
+	position: relative;
+	z-index: 4;
+	display: flex;
+	gap: 1px;
+	margin-left: auto;
+}
+
+.win7-btn {
+	display: grid;
+	width: 30px;
+	height: 20px;
+	padding: 0;
+	place-items: center;
+	color: #fff;
+	background:
+		linear-gradient(180deg, rgb(245 252 255 / 94%) 0%, rgb(132 191 221 / 92%) 48%, rgb(54 128 175 / 94%) 52%, rgb(151 204 228 / 94%) 100%);
+	border: 1px solid rgb(255 255 255 / 78%);
+	border-radius: 2px 2px 3px 3px;
+	box-shadow: 0 1px 2px rgb(20 67 101 / 66%), inset 0 0 3px rgb(255 255 255 / 58%);
+	font-family: "Segoe UI", Tahoma, sans-serif;
+	line-height: 1;
+	cursor: default;
+}
+
+.win7-btn.minimize span {
+	width: 10px;
+	height: 2px;
+	align-self: end;
+	margin-bottom: 4px;
+	background: #fff;
+	box-shadow: 0 1px 1px rgb(24 74 105 / 70%);
+}
+
+.win7-btn.maximize span {
+	width: 9px;
+	height: 8px;
+	border: 1px solid #fff;
+	box-shadow: inset 0 2px rgb(255 255 255 / 70%);
+}
+
+.win7-btn.close {
+	width: 46px;
+	background:
+		linear-gradient(180deg, #ffd8cf 0%, #ef9d89 45%, #bd4b3b 52%, #dc7562 100%);
+	border-color: #edb7aa;
+	font-size: 15px;
+}
+
+.win7-btn:hover {
+	filter: brightness(1.12);
+	box-shadow: 0 1px 4px rgb(31 91 125 / 72%), inset 0 0 4px rgb(255 255 255 / 78%);
+}
+
+.win7-btn.close:hover {
+	background:
+		linear-gradient(180deg, #fff0ec 0%, #f8aa97 45%, #d84b38 52%, #ef8069 100%);
+	filter: brightness(1.06);
+}
+
+.win7-body {
+	position: relative;
+	z-index: 2;
+	min-height: 480px;
+}
+
+/* Windows 7 Aero 2009 — final effective theme */
+:root {
+	color-scheme: light;
+	--offdep-ink: #10263a;
+	--offdep-muted: #35536b;
+	--offdep-aero-line: #244e70;
+	font-family: "Segoe UI", "Segoe UI Variable", Tahoma, Verdana, Arial, sans-serif;
+}
+
+body {
+	background:
+		linear-gradient(135deg, rgb(12 63 105 / 18%), rgb(92 166 208 / 10%) 45%, rgb(14 76 120 / 24%)),
+		url("bliss.jpg") center/cover no-repeat fixed;
+}
+
+.app-header {
+	min-height: 68px;
+	padding: 7px clamp(18px, 4vw, 54px);
+	background:
+		radial-gradient(ellipse at 16% 0%, rgb(255 255 255 / 74%), transparent 35%),
+		linear-gradient(180deg, rgb(244 250 254 / 88%) 0%, rgb(205 228 241 / 72%) 44%, rgb(112 166 194 / 64%) 48%, rgb(237 246 250 / 78%) 100%);
+	border: 0;
+	border-bottom: 1px solid rgb(22 72 107 / 82%);
+	box-shadow:
+		inset 0 1px rgb(255 255 255 / 96%),
+		inset 0 -1px rgb(255 255 255 / 48%),
+		0 4px 16px rgb(4 45 79 / 28%);
+	backdrop-filter: blur(18px) saturate(155%);
+}
+
+.brand img {
+	width: clamp(118px, 12vw, 148px);
+	filter: drop-shadow(0 1px 1px #fff);
+}
+
+.main-nav {
+	gap: 3px;
+}
+
+.main-nav a {
+	min-height: 34px;
+	padding: 8px 10px;
+	color: #123650;
+	border: 1px solid transparent;
+	border-radius: 5px;
+	text-shadow: 0 1px rgb(255 255 255 / 88%);
+}
+
+.main-nav a:hover {
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 88%), rgb(176 214 235 / 78%) 46%, rgb(95 156 193 / 72%) 52%, rgb(205 232 246 / 86%));
+	border-color: rgb(54 111 147 / 82%);
+	box-shadow: inset 0 1px rgb(255 255 255 / 96%), 0 1px 4px rgb(24 74 105 / 22%);
+}
+
+.main-nav a[aria-current="page"] {
+	color: #0c2c45;
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 94%), rgb(216 237 248 / 88%) 45%, rgb(145 193 218 / 86%) 52%, rgb(224 240 248 / 92%));
+	border: 1px solid #638fa9;
+	box-shadow: inset 0 1px rgb(255 255 255 / 96%), 0 1px 5px rgb(21 70 101 / 20%);
+}
+
+.main-nav a[aria-current="page"]::after {
+	display: none;
+}
+
+.language-select {
+	color: #123650;
+	background: linear-gradient(180deg, rgb(255 255 255 / 92%), rgb(197 220 233 / 88%));
+	border: 1px solid #789caf;
+	border-radius: 4px;
+}
+
+.page-content {
+	width: min(820px, calc(100% - 36px));
+	margin: 34px auto;
+}
+
+.hero-card,
+.content-card {
+	border: 1px solid rgb(34 85 119 / 88%);
+	border-radius: 7px;
+	box-shadow:
+		inset 0 0 0 1px rgb(255 255 255 / 72%),
+		inset 0 22px 46px rgb(255 255 255 / 14%),
+		0 16px 38px rgb(7 47 78 / 38%);
+	backdrop-filter: blur(12px) saturate(130%);
+}
+
+.hero-card {
+	min-height: 520px;
+	background:
+		linear-gradient(180deg, rgb(244 250 253 / 94%) 0%, rgb(230 242 248 / 88%) 48%, rgb(198 220 232 / 90%) 100%);
+}
+
+.aero-titlebar {
+	min-height: 34px;
+	margin: -1px -1px 0;
+	padding: 2px 5px 2px 9px;
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 76%) 0%, rgb(186 220 239 / 66%) 42%, rgb(85 154 190 / 78%) 48%, rgb(47 112 154 / 82%) 100%);
+	border: 1px solid #315f7f;
+	border-radius: 6px 6px 0 0;
+	box-shadow:
+		inset 0 1px rgb(255 255 255 / 92%),
+		inset 0 -1px rgb(21 83 123 / 74%);
+	font-size: 12px;
+	font-weight: 400;
+	text-shadow: 0 1px 2px #164766;
+}
+
+.aero-titlebar::before {
+	position: absolute;
+	inset: 1px 72px 7px 6px;
+	border-radius: 20px;
+	background: linear-gradient(180deg, rgb(255 255 255 / 58%), transparent);
+	content: "";
+	pointer-events: none;
+}
+
+.aero-window-controls {
+	z-index: 2;
+	gap: 1px;
+}
+
+.aero-window-control {
+	width: 29px;
+	height: 18px;
+	border: 1px solid rgb(255 255 255 / 64%);
+	border-radius: 2px 2px 3px 3px;
+	box-shadow: 0 1px 2px rgb(18 65 96 / 60%), inset 0 1px rgb(255 255 255 / 48%);
+	font-size: 12px;
+}
+
+.aero-close {
+	width: 46px;
+	background:
+		linear-gradient(180deg, #fbd5cc 0%, #dc816e 46%, #a52d20 52%, #d45b48 100%);
+	border-color: #dfa296;
+	font-size: 15px;
+}
+
+.xp-window-content {
+	background:
+		radial-gradient(ellipse at 50% 15%, rgb(255 255 255 / 82%), transparent 44%),
+		linear-gradient(180deg, rgb(255 255 255 / 20%), transparent 70%);
+}
+
+.hero-card h1,
+.content-card h2,
+.hero-card .hero-tagline {
+	color: #10263a;
+}
+
+.hero-card p,
+.content-card p,
+.credits-list {
+	color: #35536b;
+}
+
+.hero-image {
+	border: 1px solid #91aec0;
+	border-radius: 4px;
+	box-shadow: 0 7px 16px rgb(25 79 110 / 22%), inset 0 0 0 1px #fff;
+}
+
+.content-card {
+	background:
+		linear-gradient(180deg, rgb(250 253 255 / 94%), rgb(231 241 247 / 92%) 55%, rgb(205 224 235 / 92%));
+}
+
+.content-card h2 {
+	padding: 7px 10px;
+	margin: -8px 0 14px;
+	background: linear-gradient(180deg, rgb(255 255 255 / 92%), rgb(215 232 242 / 88%) 48%, rgb(173 205 224 / 88%) 52%, rgb(225 239 247 / 92%));
+	border: 1px solid #85a4b7;
+	border-radius: 3px;
+	box-shadow: inset 0 1px rgb(255 255 255 / 94%), 0 1px 3px rgb(30 76 102 / 14%);
+	text-align: left;
+}
+
+.button-primary,
+.button-download {
+	color: #123650;
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 96%), rgb(225 238 246 / 94%) 48%, rgb(176 208 226 / 94%) 52%, rgb(229 241 248 / 96%));
+	border: 1px solid #7898aa;
+	border-radius: 4px;
+	box-shadow: inset 0 1px rgb(255 255 255 / 94%), 0 2px 5px rgb(31 78 103 / 20%);
+}
+
+.button-primary:hover,
+.button-download:hover {
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 96%), rgb(211 235 247 / 94%) 48%, rgb(118 181 213 / 94%) 52%, rgb(218 238 248 / 96%));
+	border-color: #4b87a9;
+	box-shadow: inset 0 1px rgb(255 255 255 / 98%), 0 3px 7px rgb(35 96 130 / 28%);
+}
+
+.hero-card .button-primary,
+#download .button-download {
+	color: #fff;
+	background:
+		linear-gradient(180deg, #82bfe1 0%, #4b96bf 48%, #2f719a 52%, #63a4c8 100%);
+	border-color: #326b8d;
+	text-shadow: 0 1px 2px #1b4c69;
+}
+
+.site-footer {
+	color: #31536a;
+	text-shadow: 0 1px rgb(255 255 255 / 72%);
+}
+
+@media (max-width: 900px) {
+	.app-header {
+		min-height: 64px;
+	}
+
+	.page-content {
+		width: calc(100% - 24px);
+	}
+}
+
+/* Frutiger Aero direction */
+body {
+	background:
+		radial-gradient(circle at 12% 18%, rgb(255 255 255 / 62%) 0 4px, transparent 5px),
+		radial-gradient(circle at 88% 24%, rgb(255 255 255 / 52%) 0 7px, transparent 8px),
+		radial-gradient(ellipse at 82% 72%, rgb(156 248 182 / 64%) 0 90px, transparent 200px),
+		radial-gradient(ellipse at 18% 82%, rgb(69 192 250 / 58%) 0 130px, transparent 260px),
+		radial-gradient(circle at 52% 8%, rgb(255 255 255 / 88%) 0 40px, transparent 260px),
+		linear-gradient(145deg, #53b9eb 0%, #8fe3ee 30%, #77d8c7 58%, #79be66 100%);
+	background-attachment: fixed;
+}
+
+body::before,
+body::after {
+	position: fixed;
+	z-index: 0;
+	border: 1px solid rgb(255 255 255 / 64%);
+	border-radius: 50%;
+	box-shadow:
+		inset 8px 8px 18px rgb(255 255 255 / 48%),
+		inset -10px -12px 24px rgb(52 155 201 / 22%),
+		0 14px 38px rgb(28 130 169 / 18%);
+	content: "";
+	pointer-events: none;
+}
+
+body::before {
+	top: 15%;
+	left: -38px;
+	width: 150px;
+	height: 150px;
+	background: radial-gradient(circle at 32% 28%, rgb(255 255 255 / 92%), rgb(103 224 241 / 42%) 28%, rgb(79 194 165 / 18%) 58%, transparent 62%);
+}
+
+body::after {
+	right: 3%;
+	bottom: 8%;
+	width: 230px;
+	height: 230px;
+	background: radial-gradient(circle at 36% 26%, rgb(255 255 255 / 88%), rgb(94 210 238 / 42%) 30%, rgb(107 200 151 / 18%) 58%, transparent 62%);
+}
+
+.app-header {
+	background:
+		radial-gradient(ellipse at 18% -30%, rgb(255 255 255 / 92%), transparent 48%),
+		linear-gradient(180deg, rgb(232 251 255 / 82%) 0%, rgb(127 210 230 / 70%) 44%, rgb(43 151 189 / 64%) 50%, rgb(192 241 225 / 82%) 100%);
+	border-bottom: 1px solid rgb(40 139 159 / 86%);
+	box-shadow:
+		inset 0 1px rgb(255 255 255 / 96%),
+		inset 0 -1px rgb(222 255 238 / 64%),
+		0 5px 18px rgb(25 123 150 / 28%);
+	backdrop-filter: blur(20px) saturate(170%);
+}
+
+.brand img {
+	filter: drop-shadow(0 2px 2px rgb(255 255 255 / 92%));
+}
+
+.main-nav a {
+	color: #155b78;
+	text-shadow: 0 1px rgb(255 255 255 / 92%);
+}
+
+.main-nav a:hover {
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 92%), rgb(154 223 230 / 82%) 46%, rgb(58 180 183 / 72%) 52%, rgb(200 245 218 / 88%));
+	border-color: rgb(48 151 158 / 82%);
+}
+
+.main-nav a[aria-current="page"] {
+	color: #125267;
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 96%), rgb(181 235 235 / 88%) 46%, rgb(91 190 190 / 84%) 52%, rgb(220 248 227 / 92%));
+	border-color: #63aeb1;
+	box-shadow: inset 0 1px rgb(255 255 255 / 96%), 0 2px 7px rgb(37 128 139 / 22%);
+}
+
+.language-select {
+	color: #155b78;
+	background: linear-gradient(180deg, rgb(255 255 255 / 94%), rgb(179 226 230 / 88%));
+	border-color: #70adb1;
+}
+
+.hero-card,
+.content-card {
+	background:
+		linear-gradient(135deg, rgb(255 255 255 / 82%), rgb(214 247 249 / 74%) 48%, rgb(200 236 218 / 82%));
+	border-color: rgb(55 146 155 / 82%);
+	box-shadow:
+		inset 0 0 0 1px rgb(255 255 255 / 84%),
+		inset 0 20px 50px rgb(255 255 255 / 24%),
+		0 18px 42px rgb(25 122 139 / 32%);
+}
+
+.hero-card {
+	overflow: hidden;
+}
+
+.hero-card::before {
+	top: 48px;
+	left: 86%;
+	width: 320px;
+	height: 320px;
+	background:
+		radial-gradient(circle at 42% 35%, rgb(255 255 255 / 82%) 0 5%, rgb(153 228 239 / 44%) 18%, rgb(88 201 168 / 18%) 48%, transparent 68%);
+	filter: blur(.2px);
+	opacity: .72;
+}
+
+.aero-titlebar {
+	background:
+		radial-gradient(ellipse at 24% -35%, rgb(255 255 255 / 96%), transparent 58%),
+		linear-gradient(180deg, #b7edfa 0%, #51bcce 44%, #258fa9 50%, #67cbb4 100%);
+	border-color: #2b98a1;
+	text-shadow: 0 1px 2px #1d6879;
+}
+
+.xp-window-content {
+	background:
+		radial-gradient(circle at 74% 20%, rgb(255 255 255 / 74%), transparent 18rem),
+		linear-gradient(135deg, rgb(255 255 255 / 48%), rgb(171 232 219 / 26%) 62%, rgb(116 203 224 / 18%));
+}
+
+.hero-card h1,
+.content-card h2,
+.hero-card .hero-tagline {
+	color: #17606f;
+	text-shadow: 0 1px rgb(255 255 255 / 88%);
+}
+
+.hero-card p,
+.content-card p,
+.credits-list {
+	color: #3d7180;
+}
+
+.hero-image {
+	border: 1px solid #72b7b8;
+	box-shadow: 0 8px 18px rgb(38 138 147 / 24%), inset 0 0 0 1px #fff;
+}
+
+.content-card h2 {
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 88%), rgb(178 233 226 / 82%) 48%, rgb(91 183 174 / 78%) 52%, rgb(210 246 225 / 88%));
+	border-color: #64aaa7;
+}
+
+.button-primary,
+.button-download {
+	color: #17606f;
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 96%), rgb(192 238 233 / 92%) 48%, rgb(92 185 177 / 88%) 52%, rgb(210 246 224 / 94%));
+	border: 1px solid #55a4a1;
+	box-shadow: inset 0 1px rgb(255 255 255 / 96%), 0 3px 8px rgb(42 132 133 / 24%);
+}
+
+.button-primary:hover,
+.button-download:hover {
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 96%), rgb(178 235 244 / 92%) 48%, rgb(63 176 200 / 88%) 52%, rgb(205 247 226 / 94%));
+	border-color: #3e9cad;
+	box-shadow: inset 0 1px rgb(255 255 255 / 98%), 0 5px 10px rgb(38 137 158 / 30%);
+}
+
+.hero-card .button-primary,
+#download .button-download {
+	color: #fff;
+	background:
+		linear-gradient(180deg, #85e1d1 0%, #4bb7aa 48%, #238d82 52%, #78ceb0 100%);
+	border-color: #278b82;
+	text-shadow: 0 1px 2px #1d7069;
+}
+
+.site-footer {
+	color: #315f6b;
+	text-shadow: 0 1px rgb(255 255 255 / 78%);
+}
+
+/* Final Aero 2009 override */
+:root {
+	color-scheme: light;
+	--offdep-aero-blue: #62b3e6;
+	--offdep-aero-deep: #1d5a9a;
+	--offdep-aero-line: #91aebe;
+	--offdep-ink: #183958;
+	--offdep-muted: #4d6680;
+	--offdep-canvas: #77a7cd;
+	font-family: "Segoe UI", Tahoma, Verdana, Arial, sans-serif;
+}
+
+body {
+	background:
+		radial-gradient(ellipse at 72% 8%, rgb(255 255 255 / 60%), transparent 28rem),
+		linear-gradient(145deg, rgb(151 202 226 / 68%), rgb(54 127 179 / 54%) 48%, rgb(25 82 135 / 66%)),
+		url("bliss.jpg") center/cover no-repeat fixed;
+}
+
+.app-header {
+	min-height: 64px;
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 76%) 0%, rgb(223 240 252 / 58%) 42%, rgb(112 163 199 / 52%) 48%, rgb(47 112 160 / 58%) 100%);
+	border: 1px solid rgb(31 79 119 / 78%);
+	border-width: 0 0 1px;
+	box-shadow:
+		inset 0 1px rgb(255 255 255 / 88%),
+		inset 0 -1px rgb(255 255 255 / 38%),
+		0 3px 14px rgb(15 54 91 / 30%);
+	backdrop-filter: blur(16px) saturate(145%);
+}
+
+.brand img {
+	width: clamp(108px, 11vw, 138px);
+	filter: drop-shadow(0 1px 1px rgb(255 255 255 / 90%));
+}
+
+.main-nav a {
+	min-height: 36px;
+	padding: 8px 11px;
+	color: #153a5e;
+	border: 1px solid transparent;
+	border-radius: 4px;
+	text-shadow: 0 1px rgb(255 255 255 / 90%);
+}
+
+.main-nav a:hover {
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 92%), rgb(179 216 242 / 82%) 48%, rgb(104 174 218 / 82%) 52%, rgb(205 231 248 / 92%));
+	border-color: rgb(52 122 175 / 86%);
+	box-shadow: inset 0 1px rgb(255 255 255 / 95%), 0 1px 3px rgb(18 70 112 / 24%);
+}
+
+.main-nav a[aria-current="page"] {
+	color: #102f50;
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 98%), rgb(221 239 252 / 94%) 48%, rgb(150 199 231 / 94%) 52%, rgb(218 238 251 / 98%));
+	border: 1px solid #6090b4;
+	box-shadow: inset 0 1px rgb(255 255 255 / 92%), 0 1px 4px rgb(24 79 123 / 20%);
+	font-weight: 600;
+}
+
+.language-select {
+	color: #153a5e;
+	background: linear-gradient(180deg, rgb(255 255 255 / 95%), rgb(190 218 239 / 92%));
+	border: 1px solid #7298b2;
+	box-shadow: inset 0 1px rgb(255 255 255 / 92%);
+}
+
+.language-select option {
+	color: #153a5e;
+	background: #eef6fc;
+}
+
+.page-content {
+	width: min(760px, calc(100% - 32px));
+	margin: 34px auto;
+}
+
+.hero-card,
+.content-card {
+	border: 1px solid rgb(44 93 125 / 78%);
+	border-radius: 8px;
+	box-shadow:
+		inset 0 0 0 1px rgb(255 255 255 / 86%),
+		inset 0 18px 35px rgb(255 255 255 / 18%),
+		0 10px 28px rgb(20 67 105 / 32%);
+	backdrop-filter: blur(8px) saturate(125%);
+}
+
+.hero-card {
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 92%), rgb(238 247 253 / 88%) 38%, rgb(209 228 242 / 90%));
+}
+
+.aero-titlebar {
+	min-height: 38px;
+	margin: -1px -1px 0;
+	padding: 4px 7px 4px 10px;
+	background:
+		radial-gradient(ellipse at 28% -25%, rgb(255 255 255 / 96%) 0%, rgb(255 255 255 / 30%) 34%, transparent 56%),
+		linear-gradient(180deg, #91cff1 0%, #4fa0d1 42%, #2777ad 48%, #4d9ac9 58%, #91c8e7 100%);
+	border: 1px solid #2e719e;
+	border-radius: 7px 7px 0 0;
+	box-shadow:
+		inset 0 1px rgb(255 255 255 / 88%),
+		inset 0 -1px rgb(20 84 130 / 72%);
+	text-shadow: 0 1px 2px #174968;
+}
+
+.aero-window-control {
+	width: 25px;
+	height: 20px;
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 92%) 0%, rgb(150 204 233 / 92%) 48%, rgb(53 139 190 / 92%) 52%, rgb(151 205 230 / 92%) 100%);
+	border: 1px solid rgb(255 255 255 / 82%);
+	border-radius: 3px;
+	box-shadow: 0 1px 2px rgb(24 72 104 / 58%), inset 0 0 3px rgb(255 255 255 / 62%);
+}
+
+.aero-close {
+	width: 28px;
+	background:
+		linear-gradient(180deg, #ffd7ce 0%, #f29a86 48%, #b83a2b 52%, #df735f 100%);
+	border-color: #e9aea1;
+}
+
+.xp-window-content {
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 64%), transparent 34%),
+		radial-gradient(circle at 50% 20%, rgb(197 226 245 / 66%), transparent 58%);
+}
+
+.hero-card h1,
+.content-card h2 {
+	color: #183958;
+}
+
+.hero-card p,
+.content-card p,
+.credits-list {
+	color: var(--offdep-muted);
+}
+
+.hero-card .hero-tagline {
+	color: #183958;
+}
+
+.hero-image {
+	border: 1px solid #91b1c7;
+	box-shadow: 0 5px 12px rgb(35 91 125 / 24%), inset 0 0 0 1px #fff;
+}
+
+.content-card {
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 92%), rgb(239 246 252 / 94%) 42%, rgb(218 232 243 / 94%));
+}
+
+.content-card h2 {
+	padding: 9px 12px;
+	margin: -8px 0 14px;
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 96%), rgb(211 231 246 / 94%) 48%, rgb(173 207 229 / 94%) 52%, rgb(222 239 249 / 96%));
+	border: 1px solid #91aec2;
+	border-radius: 4px;
+	box-shadow: inset 0 1px rgb(255 255 255 / 92%), 0 1px 3px rgb(30 82 116 / 12%);
+}
+
+.button-primary,
+.button-download {
+	color: #17466e;
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 98%), rgb(231 241 248 / 96%) 48%, rgb(188 213 230 / 96%) 52%, rgb(232 244 251 / 98%));
+	border: 1px solid #7896aa;
+	border-radius: 4px;
+	box-shadow: inset 0 1px rgb(255 255 255 / 95%), 0 2px 4px rgb(31 78 108 / 20%);
+	font-weight: 600;
+}
+
+.button-primary:hover,
+.button-download:hover {
+	background:
+		linear-gradient(180deg, rgb(255 255 255 / 98%), rgb(217 239 252 / 96%) 48%, rgb(137 193 224 / 96%) 52%, rgb(210 235 248 / 98%));
+	border-color: #4e90b7;
+	box-shadow: inset 0 1px rgb(255 255 255 / 98%), 0 2px 6px rgb(38 105 148 / 28%);
+}
+
+.hero-card .button-primary,
+#download .button-download {
+	color: #fff;
+	background:
+		linear-gradient(180deg, #86c8ef 0%, #4e9ed0 48%, #277bb0 52%, #65b1de 100%);
+	border-color: #246891;
+	box-shadow: inset 0 1px rgb(255 255 255 / 72%), 0 3px 7px rgb(24 91 131 / 30%);
+	text-shadow: 0 1px 2px #174a70;
+}
+
+.site-footer {
+	color: #315675;
+	text-shadow: 0 1px rgb(255 255 255 / 72%);
+}
+
+/* Aero 2009 (Windows 7) presentation override */
 :root {
 	--offdep-aero-blue: #66a7df;
 	--offdep-aero-deep: #2b5da8;
