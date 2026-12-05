@@ -815,6 +815,14 @@
                 : selectedTranslations.olderVersionsHide;
         }
 
+        function updateMediaCenterImage(language) {
+            const imagePath = mediaCenterImages[language];
+            if (!imagePath) {
+                throw new Error(`Missing Windows Media Center image for language: ${language}`);
+            }
+            mediaCenterImage.src = imagePath;
+        }
+
         function setLanguage(language) {
             const selectedLanguage = Object.prototype.hasOwnProperty.call(translations, language) ? language : "en";
             const selectedTranslations = translations[selectedLanguage];
@@ -822,6 +830,7 @@
             document.documentElement.lang = selectedLanguage;
             document.title = selectedTranslations.pageTitle;
             languageSelector.value = selectedLanguage;
+            updateMediaCenterImage(selectedLanguage);
             viewLinks.forEach((link) => {
                 link.href = getPathForView(link.dataset.view);
             });
@@ -850,9 +859,6 @@
                 element.setAttribute("alt", translation);
             });
 
-            if (!mediaCenterViewer.hidden) {
-                mediaCenterImage.src = mediaCenterImages[selectedLanguage];
-            }
             updateOlderVersionsToggle();
             ukraineButton.hidden = selectedLanguage !== "uk";
 
@@ -867,18 +873,29 @@
             mediaCenterViewer.hidden = true;
             mediaCenterAudio.pause();
             document.documentElement.classList.remove("media-center-viewer-open");
+            const clippy = document.getElementById("clippy-helper");
+            if (clippy && clippyShouldBeVisible && !document.documentElement.classList.contains("is-loading")) {
+                clippy.style.display = "flex";
+            }
             mediaCenterDownload.focus();
         }
 
         mediaCenterDownload.addEventListener("click", () => {
             const selectedLanguage = languageSelector.value;
-            mediaCenterImage.src = mediaCenterImages[selectedLanguage];
+            updateMediaCenterImage(selectedLanguage);
             mediaCenterViewer.hidden = false;
             document.documentElement.classList.add("media-center-viewer-open");
+            const clippy = document.getElementById("clippy-helper");
+            if (clippy) {
+                clippy.style.display = "none";
+            }
             mediaCenterAudioStatus.textContent = "";
             mediaCenterAudio.currentTime = 0;
             mediaCenterViewer.focus();
             mediaCenterAudio.play().catch((error) => {
+                if (error && error.name === "AbortError") {
+                    return;
+                }
                 console.error("Could not play the Windows Media Center audio.", error);
                 mediaCenterAudioStatus.textContent = translations[selectedLanguage].mediaCenterAudioError;
             });
@@ -945,7 +962,7 @@
             document.documentElement.classList.remove("is-loading");
             loadingScreen.setAttribute("aria-hidden", "true");
             const clippy = document.getElementById("clippy-helper");
-            if (clippy && clippyShouldBeVisible) {
+            if (clippy && clippyShouldBeVisible && mediaCenterViewer.hidden) {
                 clippy.style.display = "flex";
             }
         }
@@ -1289,7 +1306,7 @@
     const clippy = document.getElementById('clippy-helper');
     if (clippy && !sessionStorage.getItem('clippyClosed-v2')) {
       clippyShouldBeVisible = true;
-      if (!document.documentElement.classList.contains('is-loading')) {
+      if (!document.documentElement.classList.contains('is-loading') && mediaCenterViewer.hidden) {
         clippy.style.display = 'flex';
       }
     }
