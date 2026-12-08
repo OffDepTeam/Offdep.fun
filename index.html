@@ -16,7 +16,6 @@
         </a>
         <nav class="main-nav" aria-label="Main navigation" data-i18n-aria-label="mainNavigation">
             <a href="/info" data-view="info" data-i18n="navInfo">Info</a>
-            <a href="/news" data-view="news" data-i18n="navNews">News</a>
             <a href="https://github.com/OffDepTeam/Offdep.fun">Github</a>
             <a href="/download" data-view="download" data-i18n="navDownload">Download</a>
             <a href="/contact" data-view="contact" data-i18n="navContact">Contact</a>
@@ -95,9 +94,9 @@
             </div>
         </section>
         <section class="content-card" id="not-found" data-view-panel hidden>
-            <h2>404 - Page not found</h2>
-            <p>The page you are looking for doesn't exist or may have moved.</p>
-            <a class="button-primary" href="/" data-view="home">Return to OffDep</a>
+            <h2 data-i18n="notFoundTitle">404 - Page not found</h2>
+            <p data-i18n="notFoundDescription">The page you are looking for doesn't exist or may have moved.</p>
+            <a class="button-primary" href="/" data-view="home" data-i18n="notFoundReturn">Return to OffDep</a>
         </section>
         <section class="content-card" id="github" data-view-panel hidden>
             <h2 data-i18n="githubTitle">GitHub</h2>
@@ -132,36 +131,6 @@
                 <li>Community support: GitHub and Discord contributors</li>
             </ul>
         </section>
-        <section class="content-card" id="news" data-view-panel hidden>
-            <h2 data-i18n="newsTitle">News</h2>
-            <article>
-                <h3>V1.0.0</h3>
-                <p data-i18n="newsV100Date">On November 9, 2026, OffDep site version 1.0.0 officially opened to the public.</p>
-                <p data-i18n="newsDesignMinimalist">Design - Minimalist</p>
-            </article>
-            <article>
-                <h3>V1.0.1</h3>
-                <p data-i18n="newsV101Date">On November 15, 2026, OffDep site version 1.0.1 was released.</p>
-                <p data-i18n="newsDesignAero">Design - Aero 2009</p>
-                <p data-i18n="newsV101Tabs">Tabs - Added Privacy Policy and Credits.</p>
-            </article>
-            <article>
-                <h3>V1.1.0</h3>
-                <p data-i18n="newsV110Date">On November 17, 2026, OffDep site version 1.1.0 was released.</p>
-                <p data-i18n="newsDesignAero">Design - Aero 2009</p>
-                <p data-i18n="newsV110EasterEggs">Easter Eggs - Added a BSOD that appears after clicking the OffDep title five times. Clippy also appears after spending 15 seconds on any tab.</p>
-            </article>
-            <article>
-                <h3>V2.0</h3>
-                <p data-i18n="newsV200Date">On November 20, 2026, OffDep site version 2.0 was released.</p>
-                <p data-i18n="newsDesignAero">Design - Aero 2009</p>
-                <p data-i18n="newsV200EasterEggs">Easter Eggs - Added an Easter egg: switch to Ukrainian and click the "не натискати" button to play the song "Ой хто п'є, тому наливайте".</p>
-            </article>
-            <article>
-                <h3>V2.1</h3>
-                <p data-i18n="newsV210Date">On November 21, 2026, OffDep site version 2.1 was released.</p>
-                <p><span data-i18n="newsV210TabsPrefix">Tabs - Added the News tab.</span></p>
-            </article>
         </section>
         <section class="content-card" id="discord" data-view-panel hidden>
             <h2 data-i18n="discordTitle">Discord</h2>
@@ -177,7 +146,7 @@
 
     <div class="media-center-viewer" id="media-center-viewer" role="dialog" aria-modal="true" aria-label="Windows Media Center for Windows 7" data-i18n-aria-label="mediaCenterTitle" tabindex="-1" hidden>
         <p class="media-center-audio-status" id="media-center-audio-status" role="status" aria-live="polite"></p>
-        <img class="media-center-image" id="media-center-image" alt="Windows Media Center for Windows 7" data-i18n-alt="mediaCenterTitle">
+        <video class="media-center-video" id="media-center-video" autoplay playsinline preload="metadata" aria-label="Windows Media Center for Windows 7" data-i18n-aria-label="mediaCenterTitle"></video>
     </div>
 
     <footer class="site-footer">
@@ -209,17 +178,17 @@
         const olderVersions = document.getElementById("older-versions");
         const mediaCenterDownload = document.getElementById("media-center-download");
         const mediaCenterViewer = document.getElementById("media-center-viewer");
-        const mediaCenterImage = document.getElementById("media-center-image");
+        const mediaCenterVideo = document.getElementById("media-center-video");
         const mediaCenterAudio = document.getElementById("media-center-audio");
         mediaCenterAudio.volume = 1;
         const mediaCenterAudioStatus = document.getElementById("media-center-audio-status");
-        const mediaCenterImages = {
-            en: "english.gif",
-            ru: "russian.gif",
-            de: "german.gif",
-            uk: "ukrainian.gif",
-            kk: "kazakh.gif",
-            bg: "bulgarian.gif"
+        const mediaCenterVideos = {
+            en: "english.mp4",
+            ru: "russian.mp4",
+            de: "german.mp4",
+            uk: "ukrainian.mp4",
+            kk: "kazakh.mp4",
+            bg: "bulgarian.mp4"
         };
         const ukraineButton = document.getElementById("ukraine-button");
         const loadingViews = new Set(["home", "info", "download", "news", "contact", "privacy", "credits"]);
@@ -341,6 +310,9 @@
                 clippyDescription: "Would you like help with installation or just want to hang out with other retro fans?",
                 clippyJoin: "Join our Discord",
                 clippyClose: "Close",
+                notFoundTitle: "Error 404",
+                notFoundDescription: "Page not found.",
+                notFoundReturn: "Return to OffDep",
                 footer: "© OffDep 2026. Not created by Microsoft Corporation®."
             },
             ru: {
@@ -428,6 +400,9 @@
                 clippyDescription: "Нужна помощь с установкой или хотите пообщаться с другими поклонниками ретро?",
                 clippyJoin: "Присоединиться к Discord",
                 clippyClose: "Закрыть",
+                notFoundTitle: "Ошибка 404",
+                notFoundDescription: "Страница не найдена.",
+                notFoundReturn: "Вернуться на OffDep",
                 footer: "© OffDep 2026. Проект не создан корпорацией Microsoft®."
             },
             de: {
@@ -515,6 +490,9 @@
                 clippyDescription: "Möchten Sie Hilfe bei der Installation oder einfach mit anderen Retro-Fans zusammen sein?",
                 clippyJoin: "Unserem Discord beitreten",
                 clippyClose: "Schließen",
+                notFoundTitle: "Der Fehler 404",
+                notFoundDescription: "Seite nicht gefunden.",
+                notFoundReturn: "Zurück zu OffDep",
                 footer: "© OffDep 2026. Nicht von der Microsoft Corporation® erstellt."
             },
             uk: {
@@ -602,6 +580,9 @@
                 clippyDescription: "Потрібна допомога з встановленням чи просто хочете поспілкуватися з іншими шанувальниками ретро?",
                 clippyJoin: "Приєднатися до нашого Discord",
                 clippyClose: "Закрити",
+                notFoundTitle: "Помилка 404",
+                notFoundDescription: "Сторінку не знайдено.",
+                notFoundReturn: "Повернутися на OffDep",
                 footer: "© OffDep 2026. Проєкт не створений корпорацією Microsoft®."
             },
             kk: {
@@ -689,6 +670,9 @@
                 clippyDescription: "Орнатуға көмек керек пе немесе басқа ретро әуесқойлармен қауымдасқыларыңыз келе ме?",
                 clippyJoin: "Біздің Discord-қа қосылу",
                 clippyClose: "Жабу",
+                notFoundTitle: "Қате 404",
+                notFoundDescription: "Бет табылмады.",
+                notFoundReturn: "OffDep сайтына оралу",
                 footer: "© OffDep 2026. Жобаны Microsoft® корпорациясы жасамаған."
             },
             bg: {
@@ -776,6 +760,9 @@
                 clippyDescription: "Имате ли нужда от помощ при инсталиране или искате да общувате с други любители на ретро софтуера?",
                 clippyJoin: "Присъединете се към нашия Discord",
                 clippyClose: "Затваряне",
+                notFoundTitle: "Грешка 404",
+                notFoundDescription: "Страницата не е намерена.",
+                notFoundReturn: "Върнете се към OffDep",
                 footer: "© OffDep 2026. Проектът не е създаден от Microsoft Corporation®."
             }
         };
@@ -815,12 +802,15 @@
                 : selectedTranslations.olderVersionsHide;
         }
 
-        function updateMediaCenterImage(language) {
-            const imagePath = mediaCenterImages[language];
-            if (!imagePath) {
-                throw new Error(`Missing Windows Media Center image for language: ${language}`);
+        function updateMediaCenterVideo(language) {
+            const videoPath = mediaCenterVideos[language];
+            if (!videoPath) {
+                throw new Error(`Missing Windows Media Center video for language: ${language}`);
             }
-            mediaCenterImage.src = imagePath;
+            if (mediaCenterVideo.getAttribute("src") !== videoPath) {
+                mediaCenterVideo.src = videoPath;
+                mediaCenterVideo.load();
+            }
         }
 
         function setLanguage(language) {
@@ -830,7 +820,7 @@
             document.documentElement.lang = selectedLanguage;
             document.title = selectedTranslations.pageTitle;
             languageSelector.value = selectedLanguage;
-            updateMediaCenterImage(selectedLanguage);
+            updateMediaCenterVideo(selectedLanguage);
             viewLinks.forEach((link) => {
                 link.href = getPathForView(link.dataset.view);
             });
@@ -871,6 +861,8 @@
 
         function closeMediaCenterViewer() {
             mediaCenterViewer.hidden = true;
+            mediaCenterVideo.pause();
+            mediaCenterVideo.currentTime = 0;
             mediaCenterAudio.pause();
             document.documentElement.classList.remove("media-center-viewer-open");
             const clippy = document.getElementById("clippy-helper");
@@ -882,7 +874,7 @@
 
         mediaCenterDownload.addEventListener("click", () => {
             const selectedLanguage = languageSelector.value;
-            updateMediaCenterImage(selectedLanguage);
+            updateMediaCenterVideo(selectedLanguage);
             mediaCenterViewer.hidden = false;
             document.documentElement.classList.add("media-center-viewer-open");
             const clippy = document.getElementById("clippy-helper");
@@ -892,6 +884,13 @@
             mediaCenterAudioStatus.textContent = "";
             mediaCenterAudio.currentTime = 0;
             mediaCenterViewer.focus();
+            mediaCenterVideo.currentTime = 0;
+            mediaCenterVideo.play().catch((error) => {
+                if (error && error.name === "AbortError") {
+                    return;
+                }
+                console.error("Could not play the Windows Media Center video.", error);
+            });
             mediaCenterAudio.play().catch((error) => {
                 if (error && error.name === "AbortError") {
                     return;
